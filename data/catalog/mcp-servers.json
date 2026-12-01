@@ -589,6 +589,10 @@
       "url": "https://github.com/codeurali/mcp-dataverse"
     },
     {
+      "name": "com.okhlopkov/community",
+      "url": "https://okhlopkov.com/mcp/"
+    },
+    {
       "name": "competlab/competlab-mcp-server",
       "url": "https://github.com/competlab/competlab-mcp-server"
     },

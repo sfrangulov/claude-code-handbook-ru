@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 809.
+**Записей:** 810.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -164,6 +164,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [CodeLogicIncEngineering/codelogic-mcp-server](https://github.com/lineai-intelligence/lineai-mcp-server)
 - [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity)
 - [codeurali/mcp-dataverse](https://github.com/codeurali/mcp-dataverse)
+- [com.okhlopkov/community](https://okhlopkov.com/mcp/)
 - [competlab/competlab-mcp-server](https://github.com/competlab/competlab-mcp-server)
 - [ConfigCat/mcp-server](https://github.com/configcat/mcp-server)
 - [confluentinc/mcp-confluent](https://github.com/confluentinc/mcp-confluent)
