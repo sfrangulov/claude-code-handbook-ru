@@ -24,6 +24,7 @@
   ],
   "channels": [
     { "name": "@cc_consultant (Telegram, RU)", "url": "https://t.me/cc_consultant", "desc": "Это руководство и ежедневные разборы." },
+    { "name": "@ohld_chat (Telegram, RU)", "url": "https://t.me/ohld_chat", "desc": "Чат практиков про Claude Code, Codex, Cursor и MCP. По его истории и другим русскоязычным AI-чатам ищет бесплатный удалённый MCP-сервер `https://mcp.okhlopkov.com/mcp` (вход через Telegram, только чтение) — подробности на [okhlopkov.com/mcp](https://okhlopkov.com/mcp/)." },
     { "name": "Anthropic Discord", "url": "https://www.anthropic.com/discord", "desc": "Каналы `#claude-code`, `#skills-and-tools`, `#show-and-tell`." },
     { "name": "r/ClaudeAI", "url": "https://www.reddit.com/r/ClaudeAI/", "desc": "Сообщество на Reddit." },
     { "name": "r/Anthropic", "url": "https://www.reddit.com/r/Anthropic/", "desc": "Официальный сабреддит." }
