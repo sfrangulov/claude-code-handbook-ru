@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 810.
+**Записей:** 811.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -85,6 +85,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [ark-forge/mcp-eu-ai-act](https://github.com/ark-forge/mcp-eu-ai-act)
 - [arnstarn/mcp-server-spotinst](https://github.com/arnstarn/mcp-server-spotinst)
 - [arpitbatra123/mcp-googletasks](https://github.com/arpitbatra123/mcp-googletasks)
+- [assetfeed/assetfeed-mcp](https://github.com/assetfeed/assetfeed-mcp)
 - [atlasprzetargow/mcp-server](https://github.com/atlasprzetargow/mcp-server)
 - [atomicchonk/roadrecon_mcp_server](https://github.com/atomicchonk/roadrecon_mcp_server)
 - [atomno-labs/mcp-cbr-rates](https://github.com/atomno-mcp/mcp-cbr-rates)

@@ -5,6 +5,10 @@
       "url": "https://github.com/ashlrai/ashlr-plugin"
     },
     {
+      "name": "assetfeed/claude-plugins",
+      "url": "https://github.com/assetfeed/claude-plugins"
+    },
+    {
       "name": "Blog post about its development",
       "url": "https://blog.fsck.com/2025/10/23/naming-claude-plugins"
     },
