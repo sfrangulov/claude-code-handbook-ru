@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 810.
+**Записей:** 808.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -334,7 +334,6 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [InfluxData/influxdb3_mcp_server](https://github.com/influxdata/influxdb3_mcp_server)
 - [InhiblabCore/mcp-image-compression](https://github.com/InhiblabCore/mcp-image-compression)
 - [inspektor-gadget/ig-mcp-server](https://github.com/inspektor-gadget/ig-mcp-server)
-- [integromat/make-mcp-server](https://github.com/integromat/make-mcp-server)
 - [inventer-dev/mcp-internet-speed-test](https://github.com/inventer-dev/mcp-internet-speed-test)
 - [ip2location/mcp-ip2location-io](https://github.com/ip2location/mcp-ip2location-io)
 - [ip2whois/mcp-ip2whois](https://github.com/ip2whois/mcp-ip2whois)
@@ -463,7 +462,6 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [maxim-saplin/mcp_safe_local_python_executor](https://github.com/maxim-saplin/mcp_safe_local_python_executor)
 - [MCP CLI Client](https://github.com/vincent-pli/mcp-cli-host)
 - [MCP Declarative Java SDK](https://github.com/thought2code/mcp-annotated-java-sdk)
-- [MCP Hunt](https://mcp-hunt.com)
 - [MCP Marketplace Web Plugin](https://github.com/AI-Agent-Hub/mcp-marketplace)
 - [MCP Plexus](https://github.com/Super-I-Tech/mcp_plexus)
 - [MCP Router](https://github.com/mcp-router/mcp-router)
