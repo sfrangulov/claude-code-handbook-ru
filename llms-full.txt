@@ -22,7 +22,7 @@ CI gate: node scripts/build-readme.mjs --check
 
 Ежедневные разборы и обзоры релизов — в Telegram [@cc_consultant](https://t.me/cc_consultant). Связь и консультации: [@sfrangulov](https://t.me/sfrangulov).
 
-**Полный каталог без отбора (1410 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
+**Полный каталог без отбора (1407 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
 
 > 📄 **[Шпаргалка на 1 страницу A4 →](https://sfrangulov.github.io/claude-code-handbook-ru/)** Все горячие клавиши, слэш-команды, MCP, память, рабочие процессы, скиллы, агенты и CLI-флаги на одном листе. Скачай [готовый PDF](./cheatsheet/cheatsheet.pdf) или распечатай страницу сам через `⌘P`.
 
@@ -305,7 +305,7 @@ Anthropic свёл опыт команд к циклу **модель угроз
 
 Субагент — отдельный экземпляр Claude со своим контекстом, который выполняет подзадачу и возвращает один итоговый ответ. Субагенты полезны для изучения материалов без внесения изменений и для параллельных задач. См. [официальную документацию](https://code.claude.com/docs/en/sub-agents).
 
-> 📂 Полный каталог: **[149 записей →](./catalog/subagents.md)**
+> 📂 Полный каталог: **[148 записей →](./catalog/subagents.md)**
 
 ### Коллекции для рабочих проектов
 
@@ -728,7 +728,7 @@ claude plugin validate claude-code-playground/claude-code/mods/blast-radius
 
 [Model Context Protocol](https://modelcontextprotocol.io/) — стандарт для подключения внешних инструментов к LLM. Все MCP-серверы работают в Claude Code, Claude Desktop и Cursor.
 
-> 📂 Полный каталог: **[810 записей →](./catalog/mcp-servers.md)** — собран из [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) и официального реестра.
+> 📂 Полный каталог: **[808 записей →](./catalog/mcp-servers.md)** — собран из [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) и официального реестра.
 
 > **Правило из практики:** пять хорошо подобранных MCP-серверов лучше двадцати, но причина не та, которую обычно называют.
 >
@@ -1089,15 +1089,15 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Здесь собраны ссылки из нескольких публичных подборок. Если ищешь инструмент для редкой задачи, загляни в каталог. Качество проектов разное; мои рекомендации собраны в [главном README](../README.md).
 
-**Всего записей: 1410.**
+**Всего записей: 1407.**
 
 ## Разделы
 
 | Раздел | Описание | Записей |
 |---|---|---:|
-| [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 810 |
+| [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 808 |
 | [Скиллы](./skills.md) | скиллы под конкретные задачи | 164 |
-| [Sub-agents](./subagents.md) | специализированные субагенты | 149 |
+| [Sub-agents](./subagents.md) | специализированные субагенты | 148 |
 | [Плагины](./plugins.md) | упаковка скиллов, субагентов и MCP в один артефакт | 16 |
 | [Hooks](./hooks.md) | связанные проекты и идеи | 8 |
 | [CLAUDE.md шаблоны и opinionated-сетапы](./templates.md) | авторские конфиги | 10 |
@@ -1445,7 +1445,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 810.
+**Записей:** 808.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -1770,7 +1770,6 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [InfluxData/influxdb3_mcp_server](https://github.com/influxdata/influxdb3_mcp_server)
 - [InhiblabCore/mcp-image-compression](https://github.com/InhiblabCore/mcp-image-compression)
 - [inspektor-gadget/ig-mcp-server](https://github.com/inspektor-gadget/ig-mcp-server)
-- [integromat/make-mcp-server](https://github.com/integromat/make-mcp-server)
 - [inventer-dev/mcp-internet-speed-test](https://github.com/inventer-dev/mcp-internet-speed-test)
 - [ip2location/mcp-ip2location-io](https://github.com/ip2location/mcp-ip2location-io)
 - [ip2whois/mcp-ip2whois](https://github.com/ip2whois/mcp-ip2whois)
@@ -1899,7 +1898,6 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [maxim-saplin/mcp_safe_local_python_executor](https://github.com/maxim-saplin/mcp_safe_local_python_executor)
 - [MCP CLI Client](https://github.com/vincent-pli/mcp-cli-host)
 - [MCP Declarative Java SDK](https://github.com/thought2code/mcp-annotated-java-sdk)
-- [MCP Hunt](https://mcp-hunt.com)
 - [MCP Marketplace Web Plugin](https://github.com/AI-Agent-Hub/mcp-marketplace)
 - [MCP Plexus](https://github.com/Super-I-Tech/mcp_plexus)
 - [MCP Router](https://github.com/mcp-router/mcp-router)
@@ -2554,7 +2552,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Субагент — отдельный экземпляр Claude со своим контекстом. Удобен для read-only исследования кодовой базы (не засоряет основной контекст) и для параллельных независимых задач.
 
-**Записей:** 149.
+**Записей:** 148.
 
 📌 Курируемая подборка — в [главном README](../README.md#sub-agents). Здесь — широкая выборка для поиска и SEO.
 
@@ -2687,7 +2685,6 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [rinadelph/Agent-MCP](https://github.com/rinadelph/Agent-MCP)
 - [rkocosmergon/cosmergon-agent](https://github.com/rkocosmergon/cosmergon-agent)
 - [robhunter/agentdeals](https://github.com/robhunter/agentdeals)
-- [SciAgent-Skills](https://github.com/jaechang-hits/SciAgent-Skills)
 - [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 - [sgx-labs/statelessagent](https://github.com/sgx-labs/statelessagent)
 - [skylv-agent-evaluator](https://github.com/SKY-lv/agent-evaluator)

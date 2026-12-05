@@ -1269,10 +1269,6 @@
       "url": "https://github.com/inspektor-gadget/ig-mcp-server"
     },
     {
-      "name": "integromat/make-mcp-server",
-      "url": "https://github.com/integromat/make-mcp-server"
-    },
-    {
       "name": "inventer-dev/mcp-internet-speed-test",
       "url": "https://github.com/inventer-dev/mcp-internet-speed-test"
     },
@@ -1783,10 +1779,6 @@
     {
       "name": "MCP Declarative Java SDK",
       "url": "https://github.com/thought2code/mcp-annotated-java-sdk"
-    },
-    {
-      "name": "MCP Hunt",
-      "url": "https://mcp-hunt.com"
     },
     {
       "name": "MCP Marketplace Web Plugin",

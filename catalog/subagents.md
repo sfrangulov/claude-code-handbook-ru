@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Субагент — отдельный экземпляр Claude со своим контекстом. Удобен для read-only исследования кодовой базы (не засоряет основной контекст) и для параллельных независимых задач.
 
-**Записей:** 149.
+**Записей:** 148.
 
 📌 Курируемая подборка — в [главном README](../README.md#sub-agents). Здесь — широкая выборка для поиска и SEO.
 
@@ -142,7 +142,6 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [rinadelph/Agent-MCP](https://github.com/rinadelph/Agent-MCP)
 - [rkocosmergon/cosmergon-agent](https://github.com/rkocosmergon/cosmergon-agent)
 - [robhunter/agentdeals](https://github.com/robhunter/agentdeals)
-- [SciAgent-Skills](https://github.com/jaechang-hits/SciAgent-Skills)
 - [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 - [sgx-labs/statelessagent](https://github.com/sgx-labs/statelessagent)
 - [skylv-agent-evaluator](https://github.com/SKY-lv/agent-evaluator)
