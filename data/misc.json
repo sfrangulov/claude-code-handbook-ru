@@ -90,7 +90,8 @@
     { "name": "open-gsd/gsd-core", "url": "https://github.com/open-gsd/gsd-core", "desc": "Метапромптинг и работа с контекстом: пять фаз discuss → plan → execute → verify → ship, каждая в свежем контексте субагента. Преемник get-shit-done, который теперь в архиве." },
     { "name": "Fission-AI/OpenSpec", "url": "https://github.com/Fission-AI/OpenSpec", "desc": "Разработка по спецификациям с ИИ-ассистентами для программирования. /opsx:propose → apply → archive." },
     { "name": "bmad-code-org/BMAD-METHOD", "url": "https://github.com/bmad-code-org/BMAD-METHOD", "desc": "Breakthrough Method for Agile AI-Driven Development. Краткое описание продукта → PRD → архитектура → эпики → планирование спринта → разработка → ревью." },
-    { "name": "EveryInc/compound-engineering-plugin", "url": "https://github.com/EveryInc/compound-engineering-plugin", "desc": "Официальный плагин Compound Engineering от Every Inc. /ce-ideate → brainstorm → plan → work → review → debug → optimize." }
+    { "name": "EveryInc/compound-engineering-plugin", "url": "https://github.com/EveryInc/compound-engineering-plugin", "desc": "Официальный плагин Compound Engineering от Every Inc. /ce-ideate → brainstorm → plan → work → review → debug → optimize." },
+    { "name": "archcore-ai/archcore", "url": "https://github.com/archcore-ai/archcore", "desc": "Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by project context in Git." }
   ],
   "crossModel": [
     { "name": "musistudio/claude-code-router", "url": "https://github.com/musistudio/claude-code-router", "desc": "Маршрутизатор: заменяет API-адрес Claude на OpenRouter, DeepSeek, Ollama, Gemini, Kimi, Qwen, Groq. Позволяет выбирать модель под каждую задачу." },

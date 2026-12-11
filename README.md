@@ -483,6 +483,7 @@ tmux уже стоит у всех, и половина инструментов
 - [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) — Разработка по спецификациям с ИИ-ассистентами для программирования. /opsx:propose → apply → archive.
 - [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) — Breakthrough Method for Agile AI-Driven Development. Краткое описание продукта → PRD → архитектура → эпики → планирование спринта → разработка → ревью.
 - [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) — Официальный плагин Compound Engineering от Every Inc. /ce-ideate → brainstorm → plan → work → review → debug → optimize.
+- [archcore-ai/archcore](https://github.com/archcore-ai/archcore) — Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by project context in Git.
 
 ### Работа с разными моделями: связка Claude с Codex / Gemini / GPT
 
