@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 808.
+**Записей:** 809.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -250,6 +250,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [get-convex/convex-backend](https://stack.convex.dev/convex-mcp-server)
 - [getalai/alai-mcp-server](https://github.com/getalai/alai-mcp-server)
 - [getalby/nwc-mcp-server](https://github.com/getalby/nwc-mcp-server)
+- [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/ru/youtube-mcp-server)
 - [gigamori/mcp-run-sql-connectorx](https://github.com/gigamori/mcp-run-sql-connectorx)
 - [girste/mcp-cybersec-watchdog](https://github.com/girste/CHIHUAUDIT)
 - [githejie/mcp-server-calculator](https://github.com/githejie/mcp-server-calculator)
