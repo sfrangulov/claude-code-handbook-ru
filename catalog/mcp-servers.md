@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 808.
+**Записей:** 809.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -626,6 +626,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [recursechat/mcp-server-apple-shortcuts](https://github.com/recursechat/mcp-server-apple-shortcuts)
 - [redis/mcp-redis](https://github.com/redis/mcp-redis)
 - [redis/mcp-redis-cloud](https://github.com/redis/mcp-redis-cloud)
+- [Revenue Scout](https://github.com/akii-technologies/revenue-scout-plugins)
 - [reza-gholizade/k8s-mcp-server](https://github.com/reza-gholizade/k8s-mcp-server)
 - [ricocf/mcp-wolframalpha](https://github.com/akalaric/mcp-wolframalpha)
 - [rogertheunissenmerge-oss/mcp-server](https://github.com/rogertheunissenmerge-oss/mcp-server)
