@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 808.
+**Записей:** 809.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -291,6 +291,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [hashgraph-online/hashnet-mcp-js](https://github.com/hashgraph-online/hashnet-mcp-js)
 - [hashicorp/terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server)
 - [hbg/mcp-paperswithcode](https://github.com/hbg/mcp-paperswithcode)
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com)
 - [hechtcarmel/jetbrains-debugger-mcp-plugin](https://github.com/hechtcarmel/jetbrains-debugger-mcp-plugin)
 - [hechtcarmel/jetbrains-index-mcp-plugin](https://github.com/hechtcarmel/jetbrains-index-mcp-plugin)
 - [hellokaton/unsplash-mcp-server](https://github.com/hellokaton/unsplash-mcp-server)
