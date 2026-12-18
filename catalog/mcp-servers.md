@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 809.
+**Записей:** 811.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -164,6 +164,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [CodeLogicIncEngineering/codelogic-mcp-server](https://github.com/lineai-intelligence/lineai-mcp-server)
 - [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity)
 - [codeurali/mcp-dataverse](https://github.com/codeurali/mcp-dataverse)
+- [com.calculatorlib/calculators](https://calculatorlib.com/mcp/docs)
 - [com.okhlopkov/community](https://okhlopkov.com/mcp/)
 - [competlab/competlab-mcp-server](https://github.com/competlab/competlab-mcp-server)
 - [ConfigCat/mcp-server](https://github.com/configcat/mcp-server)
@@ -445,6 +446,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [LucasHild/mcp-server-bigquery](https://github.com/LucasHild/mcp-server-bigquery)
 - [lucygoodchild/mcp-national-rail](https://github.com/lucygoodchild/mcp-national-rail)
 - [magarcia/mcp-server-giphy](https://github.com/magarcia/mcp-server-giphy)
+- [magichourhq/magic-hour-mcp](https://github.com/magichourhq/magic-hour-mcp)
 - [MailboxValidator/mcp-mailboxvalidator](https://github.com/MailboxValidator/mcp-mailboxvalidator)
 - [mamertofabian/mcp-everything-search](https://github.com/mamertofabian/mcp-everything-search)
 - [manusa/Kubernetes MCP Server](https://github.com/containers/kubernetes-mcp-server)
