@@ -1713,6 +1713,10 @@
       "url": "https://github.com/magarcia/mcp-server-giphy"
     },
     {
+      "name": "magichourhq/magic-hour-mcp",
+      "url": "https://github.com/magichourhq/magic-hour-mcp"
+    },
+    {
       "name": "MailboxValidator/mcp-mailboxvalidator",
       "url": "https://github.com/MailboxValidator/mcp-mailboxvalidator"
     },

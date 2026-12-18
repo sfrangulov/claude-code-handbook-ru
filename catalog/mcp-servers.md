@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 809.
+**Записей:** 810.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -445,6 +445,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [LucasHild/mcp-server-bigquery](https://github.com/LucasHild/mcp-server-bigquery)
 - [lucygoodchild/mcp-national-rail](https://github.com/lucygoodchild/mcp-national-rail)
 - [magarcia/mcp-server-giphy](https://github.com/magarcia/mcp-server-giphy)
+- [magichourhq/magic-hour-mcp](https://github.com/magichourhq/magic-hour-mcp)
 - [MailboxValidator/mcp-mailboxvalidator](https://github.com/MailboxValidator/mcp-mailboxvalidator)
 - [mamertofabian/mcp-everything-search](https://github.com/mamertofabian/mcp-everything-search)
 - [manusa/Kubernetes MCP Server](https://github.com/containers/kubernetes-mcp-server)
