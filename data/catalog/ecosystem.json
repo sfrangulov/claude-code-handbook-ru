@@ -785,6 +785,10 @@
       "url": "https://github.com/FradSer/dotclaude"
     },
     {
+      "name": "dry-bag/drybag",
+      "url": "https://github.com/dry-bag/drybag"
+    },
+    {
       "name": "eyaltoledano/claude-task-master",
       "url": "https://github.com/eyaltoledano/claude-task-master"
     },

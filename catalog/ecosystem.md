@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Качество смешанное — это широкая выборка, не отбор. Используй для поиска нишевых решений по теме.
 
-**Записей:** 240.
+**Записей:** 241.
 
 📌 Курируемая подборка — в [главном README](../README.md). Здесь — широкая выборка для поиска и SEO.
 
@@ -213,6 +213,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [docker-claude-code](https://github.com/gw0/docker-claude-code)
 - [dominikmartn/harp](https://github.com/dominikmartn/harp)
 - [dotclaude](https://github.com/FradSer/dotclaude)
+- [dry-bag/drybag](https://github.com/dry-bag/drybag)
 - [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master)
 - [gemini-claude-bridge](https://github.com/weijiafu14/gemini-claude-bridge)
 - [gemini-for-claude-code](https://github.com/coffeegrind123/gemini-for-claude-code)

@@ -589,6 +589,10 @@
       "url": "https://github.com/codeurali/mcp-dataverse"
     },
     {
+      "name": "com.calculatorlib/calculators",
+      "url": "https://calculatorlib.com/mcp/docs"
+    },
+    {
       "name": "com.okhlopkov/community",
       "url": "https://okhlopkov.com/mcp/"
     },
