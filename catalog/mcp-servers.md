@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 811.
+**Записей:** 809.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -733,7 +733,6 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [timkulbaev/mcp-linkedin](https://github.com/timkulbaev/mcp-linkedin)
 - [TimLukaHorstmann/mcp-weather](https://github.com/TimLukaHorstmann/mcp-weather)
 - [timmx7/acheron-mcp-server](https://github.com/timmx7/acheron-mcp-server)
-- [tinybirdco/mcp-tinybird](https://github.com/tinybirdco/mcp-tinybird)
 - [tipdotmd/tip-md-x402-mcp-server](https://github.com/tipdotmd/tip-md-x402-mcp-server)
 - [tjclaude88/mcp-bling](https://github.com/tjclaude88/mcp-bling)
 - [Tomatio13/mcp-server-tavily](https://github.com/Tomatio13/mcp-server-tavily)
@@ -751,7 +750,6 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [tradercjz/dolphindb-mcp-server](https://github.com/tradercjz/dolphindb-mcp-server)
 - [transcribe-app/mcp-transcribe](https://github.com/transcribe-app/mcp-transcribe)
 - [transloadit/node-sdk](https://github.com/transloadit/node-sdk/tree/main/packages/mcp-server)
-- [tuannvm/mcp-trino](https://github.com/tuannvm/mcp-trino)
 - [tumf/mcp-shell-server](https://github.com/tumf/mcp-shell-server)
 - [tumf/mcp-text-editor](https://github.com/tumf/mcp-text-editor)
 - [tverney/mcp-agent-memory](https://github.com/tverney/mcp-agent-memory)
