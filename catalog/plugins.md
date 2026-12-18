@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Плагин — упаковка скиллов, субагентов, hooks и MCP-серверов в один артефакт. Ставится через `/plugin marketplace add <repo>`.
 
-**Записей:** 16.
+**Записей:** 17.
 
 📌 Курируемая подборка — в [главном README](../README.md#plugins). Здесь — широкая выборка для поиска и SEO.
 
@@ -30,6 +30,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [plugins-for-claude-natives](https://github.com/team-attention/plugins-for-claude-natives)
 - [production-grade](https://github.com/nagisanzenin/production-grade)
 - [repo-visuals](https://github.com/livlign/claude-skills/tree/main/plugins/repo-visuals)
+- [SnagBook/snagbook](https://github.com/SnagBook/snagbook)
 - [thefroject-plugins](https://github.com/bjorn-ingmanson/thefroject-plugins)
 - [TT-Wang/memem](https://github.com/TT-Wang/memem)
 - [whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin)

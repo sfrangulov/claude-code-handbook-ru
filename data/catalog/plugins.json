@@ -53,6 +53,10 @@
       "url": "https://github.com/livlign/claude-skills/tree/main/plugins/repo-visuals"
     },
     {
+      "name": "SnagBook/snagbook",
+      "url": "https://github.com/SnagBook/snagbook"
+    },
+    {
       "name": "thefroject-plugins",
       "url": "https://github.com/bjorn-ingmanson/thefroject-plugins"
     },
