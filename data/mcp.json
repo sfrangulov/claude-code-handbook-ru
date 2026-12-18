@@ -12,6 +12,7 @@
     { "name": "MCP Servers Hub (mcp.so)", "url": "https://mcp.so/", "desc": "Каталог с поиском и интерактивными демо." },
     { "name": "Glama AI MCP servers", "url": "https://glama.ai/mcp/servers", "desc": "Альтернативный каталог." },
     { "name": "Pulse MCP", "url": "https://www.pulsemcp.com/", "desc": "Каталог серверов и примеров их использования." },
+    { "name": "open-lists/awesome-mcp-servers", "url": "https://github.com/open-lists/awesome-mcp-servers", "desc": "Небольшой список открытых MCP-серверов, сгруппированных по тому, к чему они дают доступ AI-клиенту: файлы, базы данных, браузер, инструменты разработчика." },
     { "name": "Best Claude Code MCP Servers 2026 (Nimbalyst)", "url": "https://nimbalyst.com/blog/best-claude-code-mcp-servers/", "desc": "Обзор серверов для Claude Code с рейтингом." }
   ],
   "topDaily": {

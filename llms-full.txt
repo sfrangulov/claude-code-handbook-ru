@@ -769,6 +769,7 @@ claude plugin validate claude-code-playground/claude-code/mods/blast-radius
 - [MCP Servers Hub (mcp.so)](https://mcp.so/) — Каталог с поиском и интерактивными демо.
 - [Glama AI MCP servers](https://glama.ai/mcp/servers) — Альтернативный каталог.
 - [Pulse MCP](https://www.pulsemcp.com/) — Каталог серверов и примеров их использования.
+- [open-lists/awesome-mcp-servers](https://github.com/open-lists/awesome-mcp-servers) — Небольшой список открытых MCP-серверов, сгруппированных по тому, к чему они дают доступ AI-клиенту: файлы, базы данных, браузер, инструменты разработчика.
 - [Best Claude Code MCP Servers 2026 (Nimbalyst)](https://nimbalyst.com/blog/best-claude-code-mcp-servers/) — Обзор серверов для Claude Code с рейтингом.
 
 ### Главное для Claude Code (мой повседневный набор)
