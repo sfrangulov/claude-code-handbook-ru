@@ -483,7 +483,7 @@ tmux уже стоит у всех, и половина инструментов
 - [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) — Разработка по спецификациям с ИИ-ассистентами для программирования. /opsx:propose → apply → archive.
 - [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) — Breakthrough Method for Agile AI-Driven Development. Краткое описание продукта → PRD → архитектура → эпики → планирование спринта → разработка → ревью.
 - [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) — Официальный плагин Compound Engineering от Every Inc. /ce-ideate → brainstorm → plan → work → review → debug → optimize.
-- [archcore-ai/archcore](https://github.com/archcore-ai/archcore) — Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by project context in Git.
+- [archcore-ai/archcore](https://github.com/archcore-ai/archcore) — Спецификации, ADR, правила и планы лежат в `.archcore/` рядом с кодом, а локальный MCP-сервер выдаёт агенту те из них, что касаются изменяемых файлов. /archcore:plan → document → review. Плагину нужен отдельный CLI (`curl -fsSL https://archcore.ai/install.sh | bash`): он раз в сутки сам обновляется, и выключить это можно только установкой в папку без права записи. Установка и обновления отправляют анонимную статистику, `DO_NOT_TRACK=1` её отключает.
 
 ### Работа с разными моделями: связка Claude с Codex / Gemini / GPT
 
