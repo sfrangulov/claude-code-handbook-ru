@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 811.
+**Записей:** 810.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -751,7 +751,6 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [tradercjz/dolphindb-mcp-server](https://github.com/tradercjz/dolphindb-mcp-server)
 - [transcribe-app/mcp-transcribe](https://github.com/transcribe-app/mcp-transcribe)
 - [transloadit/node-sdk](https://github.com/transloadit/node-sdk/tree/main/packages/mcp-server)
-- [tuannvm/mcp-trino](https://github.com/tuannvm/mcp-trino)
 - [tumf/mcp-shell-server](https://github.com/tumf/mcp-shell-server)
 - [tumf/mcp-text-editor](https://github.com/tumf/mcp-text-editor)
 - [tverney/mcp-agent-memory](https://github.com/tverney/mcp-agent-memory)

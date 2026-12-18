@@ -2937,10 +2937,6 @@
       "url": "https://github.com/transloadit/node-sdk/tree/main/packages/mcp-server"
     },
     {
-      "name": "tuannvm/mcp-trino",
-      "url": "https://github.com/tuannvm/mcp-trino"
-    },
-    {
       "name": "tumf/mcp-shell-server",
       "url": "https://github.com/tumf/mcp-shell-server"
     },
