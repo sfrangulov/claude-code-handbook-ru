@@ -22,7 +22,7 @@ CI gate: node scripts/build-readme.mjs --check
 
 Ежедневные разборы и обзоры релизов — в Telegram [@cc_consultant](https://t.me/cc_consultant). Связь и консультации: [@sfrangulov](https://t.me/sfrangulov).
 
-**Полный каталог без отбора (1409 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
+**Полный каталог без отбора (1410 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
 
 > 📄 **[Шпаргалка на 1 страницу A4 →](https://sfrangulov.github.io/claude-code-handbook-ru/)** Все горячие клавиши, слэш-команды, MCP, память, рабочие процессы, скиллы, агенты и CLI-флаги на одном листе. Скачай [готовый PDF](./cheatsheet/cheatsheet.pdf) или распечатай страницу сам через `⌘P`.
 
@@ -296,6 +296,7 @@ Anthropic свёл опыт команд к циклу **модель угроз
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) — Помогает переносить приложение на Rust по частям и проверяет, сохранилось ли прежнее поведение. Команда `record` запускает исходную версию на сгенерированных и твоих входных данных и записывает результаты и побочные эффекты. `bridge` создаёт крейт и обёртку, через которую остальной код вызывает Rust по прежнему API. `diff` и `gate` пропускают перенос дальше, только если результаты совпали во всех записанных случаях. Код на Rust пишет агент: Claude Code, Codex, Cursor, Gemini CLI или OpenCode. Команда `rust-anything setup` подключает к ним MCP-сервер и скилл. Поддерживаются TypeScript/JavaScript, Python, C, Go, Ruby, Java и Kotlin. Команда `rust-anything go --agent claude -- <команда>` находит в медленной команде цикл, на который уходит основное время, и переносит только его. По замеру автора, версия Prettier на Rust работает в 19 раз быстрее, а вывод совпадает побайтно. Проверка охватывает только записанные случаи. Поскольку `record` многократно запускает исходный код со всеми его побочными эффектами, автор просит работать на копии проекта с тестовой базой и без боевых ключей. Проекту неделя, новые мажорные версии выходят почти ежедневно. Для установки выполни `cargo install rust-anything`, затем `rust-anything setup`. 17k⭐.
 - [motsell/compose-check/compose-migration-preflight](https://github.com/motsell/compose-check/tree/main/skills/compose-migration-preflight) — Чек-лист перед переносом или переименованием проекта Docker Compose. Сравнивает два снимка `docker compose config --format json`: фактические имена томов и сетей, пути, образы и порты. После смены каталога или имени проекта сервис может получить новый пустой том, хотя YAML не изменился. Скилл не запускает контейнеры и не переносит данные; восстановление проверяется отдельно. В снимках могут оказаться пароли и токены: удали секреты в локальной копии до того, как передашь файлы агенту. Автор — VPS-хостинг MOTSELL. Установка: `npx skills add motsell/compose-check --skill compose-migration-preflight`.
 - [Nezhinskiy/reask](https://github.com/Nezhinskiy/reask) — Когда агент задал вопрос, а ты уже потерял контекст, скилл заставляет его задать вопрос заново, в виде справки, понятной без контекста: что происходит, плюсы и минусы каждого варианта и рекомендация с уровнем уверенности.
+- [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) — Агент создаёт, правит и конвертирует `.docx`, `.xlsx`, `.pptx` и PDF командой `genoffice`: файлы обрабатываются на твоей машине, окно приложения не открывается. По словам авторов, при правке меняются только нужные места, остальное сохраняется байт в байт. `docs compare` сохраняет отличия двух версий как правки Word, `slides audit` находит на слайдах вылезший текст и наложения, `render` делает картинки страниц для проверки. CLI входит в настольное приложение для macOS, Windows и Linux, отдельно не ставится. Скилл: `npx skills add genspark-ai/genoffice`, MCP-сервер: `claude mcp add --transport stdio genoffice -- genoffice mcp`. Проект появился летом 2026 года и быстро меняется, поэтому важные документы проверяй вручную. Фрагменты, скрытые в приложении от ИИ, через CLI и MCP всё равно видны. Официальные сборки с первого запуска отправляют статистику в Google Analytics (без содержимого и имён файлов), отключается в Settings → General. Лицензия Apache-2.0, кроме папки `ee/`. 15k⭐.
 
 ### Локальные примеры
 
@@ -734,7 +735,7 @@ claude plugin validate claude-code-playground/claude-code/mods/blast-radius
 
 [Model Context Protocol](https://modelcontextprotocol.io/) — стандарт для подключения внешних инструментов к LLM. Все MCP-серверы работают в Claude Code, Claude Desktop и Cursor.
 
-> 📂 Полный каталог: **[809 записей →](./catalog/mcp-servers.md)** — собран из [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) и официального реестра.
+> 📂 Полный каталог: **[810 записей →](./catalog/mcp-servers.md)** — собран из [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) и официального реестра.
 
 > **Правило из практики:** пять хорошо подобранных MCP-серверов лучше двадцати, но причина не та, которую обычно называют.
 >
@@ -1095,13 +1096,13 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Здесь собраны ссылки из нескольких публичных подборок. Если ищешь инструмент для редкой задачи, загляни в каталог. Качество проектов разное; мои рекомендации собраны в [главном README](../README.md).
 
-**Всего записей: 1409.**
+**Всего записей: 1410.**
 
 ## Разделы
 
 | Раздел | Описание | Записей |
 |---|---|---:|
-| [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 809 |
+| [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 810 |
 | [Скиллы](./skills.md) | скиллы под конкретные задачи | 164 |
 | [Sub-agents](./subagents.md) | специализированные субагенты | 148 |
 | [Плагины](./plugins.md) | упаковка скиллов, субагентов и MCP в один артефакт | 17 |
@@ -1451,7 +1452,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 809.
+**Записей:** 810.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -1887,6 +1888,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [lpigeon/unitree-go2-mcp-server](https://github.com/lpigeon/unitree-go2-mcp-server)
 - [LucasHild/mcp-server-bigquery](https://github.com/LucasHild/mcp-server-bigquery)
 - [lucygoodchild/mcp-national-rail](https://github.com/lucygoodchild/mcp-national-rail)
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive)
 - [magarcia/mcp-server-giphy](https://github.com/magarcia/mcp-server-giphy)
 - [magichourhq/magic-hour-mcp](https://github.com/magichourhq/magic-hour-mcp)
 - [MailboxValidator/mcp-mailboxvalidator](https://github.com/MailboxValidator/mcp-mailboxvalidator)
