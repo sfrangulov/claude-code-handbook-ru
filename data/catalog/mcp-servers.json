@@ -121,6 +121,10 @@
       "url": "https://github.com/aktsmm/skill-ninja-mcp-server"
     },
     {
+      "name": "AL-Global-Org/martllm",
+      "url": "https://github.com/AL-Global-Org/martllm"
+    },
+    {
       "name": "alchemy/alchemy-mcp-server",
       "url": "https://github.com/alchemyplatform/alchemy-mcp-server"
     },
