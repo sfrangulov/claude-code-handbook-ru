@@ -5,7 +5,7 @@
       "slug": "vercel-labs/agent-browser@agent-browser",
       "url": "https://skills.sh/vercel-labs/agent-browser/agent-browser",
       "desc": "CLI для управления браузером: агент открывает страницы, заполняет формы, кликает, делает скриншоты и извлекает данные. Бери, когда агенту нужно проверить веб-приложение своими глазами или выполнить задачу на сайте. Умеет управлять и Electron-приложениями.",
-      "count": 2000000
+      "count": 2100000
     },
     {
       "slug": "mattpocock/skills@grill-me",
@@ -38,6 +38,12 @@
       "count": 1200000
     },
     {
+      "slug": "mattpocock/skills@diagnosing-bugs",
+      "url": "https://skills.sh/mattpocock/skills/diagnosing-bugs",
+      "desc": "Помогает диагностировать сложные баги и падение производительности. Сначала требует сделать быструю проверку, которая воспроизводит именно этот баг и даёт результат «прошло или упало», и только потом искать причину. Срабатывает, когда сообщаешь, что что-то сломалось, падает или тормозит.",
+      "count": 1100000
+    },
+    {
       "slug": "mattpocock/skills@codebase-design",
       "url": "https://skills.sh/mattpocock/skills/codebase-design",
       "desc": "Единый словарь для проектирования «глубоких модулей»: много возможностей за узким интерфейсом, границы в подходящих местах. Бери, когда спор идёт о границах, а команда называет одно и то же то компонентом, то сервисом, то API.",
@@ -56,40 +62,34 @@
       "count": 1000000
     },
     {
-      "slug": "mattpocock/skills@diagnosing-bugs",
-      "url": "https://skills.sh/mattpocock/skills/diagnosing-bugs",
-      "desc": "Помогает диагностировать сложные баги и падение производительности. Сначала требует сделать быструю проверку, которая воспроизводит именно этот баг и даёт результат «прошло или упало», и только потом искать причину. Срабатывает, когда сообщаешь, что что-то сломалось, падает или тормозит.",
-      "count": 1000000
-    },
-    {
       "slug": "vercel-labs/agent-skills@vercel-react-best-practices",
       "url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
       "desc": "Рекомендации Vercel по производительности React/Next.js: правильные границы между клиентом и RSC, кэширование, уменьшение размера бандла. Подключай в любом Next.js-проекте.",
-      "count": 988200
+      "count": 1000000
     },
     {
       "slug": "vercel-labs/agent-skills@web-design-guidelines",
       "url": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines",
       "desc": "Чек-лист для проверки по Web Interface Guidelines: доступность, размеры областей нажатия, рамки фокуса. Используй для ревью интерфейса перед коммитом.",
-      "count": 981300
-    },
-    {
-      "slug": "mattpocock/skills@research",
-      "url": "https://skills.sh/mattpocock/skills/research",
-      "desc": "Отдаёт исследование вопроса фоновому агенту, а ты продолжаешь работать. Агент опирается только на первоисточники (официальную документацию, исходный код, спецификации) и сохраняет выводы со ссылками в Markdown-файл в репозитории. Бери, когда нужно собрать факты об API или библиотеке, не тратя на чтение основной контекст.",
-      "count": 911300
+      "count": 1000000
     },
     {
       "slug": "microsoft/azure-skills@microsoft-foundry",
       "url": "https://skills.sh/microsoft/azure-skills/microsoft-foundry",
       "desc": "Официальный скилл Microsoft для работы с Microsoft Foundry: создаёт проект и ресурсы, разворачивает модели и агентов, запускает оценки и fine-tuning, разбирается с квотами и правами доступа. Нужен Azure Developer CLI (`azd`), расширение `microsoft.foundry` скилл при первом запуске ставит сам. Бери, только если строишь агентов или разворачиваешь модели в Azure: для обычного деплоя в Azure у Microsoft есть отдельные скиллы.",
-      "count": 903300
+      "count": 939100
     },
     {
-      "slug": "leonxlnx/taste-skill@design-taste-frontend",
-      "url": "https://skills.sh/leonxlnx/taste-skill/design-taste-frontend",
-      "desc": "Задаёт арт-дирекцию лендингам, сайтам и экранам приложений, чтобы страница не выглядела типовой сгенерированной. Скрипт предлагает три направления из библиотеки, собранной по 247 сайтам из галерей вроде Awwwards, затем проверяет вёрстку в настоящем браузере и по скриншотам на трёх ширинах. Нужны Node 22+ и Chrome, картинки скилл берёт из открытых коллекций музеев и NASA.",
-      "count": 902400
+      "slug": "microsoft/azure-skills@azure-diagnostics",
+      "url": "https://skills.sh/microsoft/azure-skills/azure-diagnostics",
+      "desc": "Официальный скилл Microsoft для разбора сбоев в Azure. Поддерживает App Service, Functions, Container Apps, AKS, виртуальные машины, Event Hubs и Service Bus. Сначала проверяет состояние ресурса, затем изучает логи, метрики и последние изменения. Если доступа к облаку нет, разбирает присланные логи. Бери, только если твои сервисы работают в Azure.",
+      "count": 932700
+    },
+    {
+      "slug": "mattpocock/skills@research",
+      "url": "https://skills.sh/mattpocock/skills/research",
+      "desc": "Отдаёт исследование вопроса фоновому агенту, а ты продолжаешь работать. Агент опирается только на первоисточники (официальную документацию, исходный код, спецификации) и сохраняет выводы со ссылками в Markdown-файл в репозитории. Бери, когда нужно собрать факты об API или библиотеке, не тратя на чтение основной контекст.",
+      "count": 931900
     }
   ]
 }

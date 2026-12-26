@@ -1897,6 +1897,10 @@
       "url": "https://github.com/MikkoParkkola/mcp-gateway"
     },
     {
+      "name": "mikrotik-mcp/mikrotik-mcp",
+      "url": "https://github.com/mikrotik-mcp/mikrotik-mcp"
+    },
+    {
       "name": "MindscapeHQ/server-raygun",
       "url": "https://github.com/MindscapeHQ/mcp-server-raygun"
     },
