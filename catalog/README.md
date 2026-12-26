@@ -7,7 +7,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Здесь собраны ссылки из нескольких публичных подборок. Если ищешь инструмент для редкой задачи, загляни в каталог. Качество проектов разное; мои рекомендации собраны в [главном README](../README.md).
 
-**Всего записей: 1413.**
+**Всего записей: 1412.**
 
 ## Разделы
 
@@ -15,7 +15,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 |---|---|---:|
 | [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 811 |
 | [Скиллы](./skills.md) | скиллы под конкретные задачи | 166 |
-| [Sub-agents](./subagents.md) | специализированные субагенты | 148 |
+| [Sub-agents](./subagents.md) | специализированные субагенты | 147 |
 | [Плагины](./plugins.md) | упаковка скиллов, субагентов и MCP в один артефакт | 17 |
 | [Hooks](./hooks.md) | связанные проекты и идеи | 8 |
 | [CLAUDE.md шаблоны и opinionated-сетапы](./templates.md) | авторские конфиги | 10 |

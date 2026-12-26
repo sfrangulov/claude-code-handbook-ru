@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Субагент — отдельный экземпляр Claude со своим контекстом. Удобен для read-only исследования кодовой базы (не засоряет основной контекст) и для параллельных независимых задач.
 
-**Записей:** 148.
+**Записей:** 147.
 
 📌 Курируемая подборка — в [главном README](../README.md#sub-agents). Здесь — широкая выборка для поиска и SEO.
 
@@ -96,7 +96,6 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [Dicklesworthstone/claude_code_agent_farm](https://github.com/Dicklesworthstone/claude_code_agent_farm)
 - [dodo-agent-plugin](https://github.com/dodopayments/dodo-agent-plugin)
 - [doggychip/agentforge](https://github.com/doggychip/agentforge)
-- [drhalto/agentmako](https://github.com/drhalto/agentmako)
 - [edge-claw/mood-booster-agent](https://github.com/edge-claw/mood-booster-agent)
 - [edobusy/agenthold](https://github.com/edobusy/agenthold)
 - [ejcho623/agent-breadcrumbs](https://github.com/ejcho623/agent-breadcrumbs)
