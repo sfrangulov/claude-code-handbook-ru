@@ -269,13 +269,13 @@ function buildLlmsFull(builtByPath) {
   // Order: README, catalog/README, then catalog/*.md sorted.
   const readmePath = join(REPO, 'README.md');
   const catalogReadme = join(REPO, 'catalog', 'README.md');
-  const catalogDir = join(REPO, 'catalog') + '/';
+  const catalogDir = join(REPO, 'catalog');
 
   const order = [];
   if (builtByPath.has(readmePath)) order.push(readmePath);
   if (builtByPath.has(catalogReadme)) order.push(catalogReadme);
   const others = [...builtByPath.keys()]
-    .filter((p) => p.startsWith(catalogDir) && p !== catalogReadme && p.endsWith('.md'))
+    .filter((p) => dirname(p) === catalogDir && p !== catalogReadme && p.endsWith('.md'))
     .sort();
   for (const p of others) order.push(p);
 
@@ -290,7 +290,8 @@ function buildLlmsFull(builtByPath) {
   ].join('\n');
 
   const sections = order.map((p) => {
-    const rel = relative(REPO, p);
+    // Same output on Windows, where relative() returns backslashes.
+    const rel = relative(REPO, p).replaceAll('\\', '/');
     return `${sep}\n# ${rel}\n${sep}\n\n${builtByPath.get(p)}`;
   });
 
