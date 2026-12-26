@@ -82,7 +82,7 @@
     {
       "slug": "microsoft/azure-skills@azure-diagnostics",
       "url": "https://skills.sh/microsoft/azure-skills/azure-diagnostics",
-      "desc": "_(новый в топе, допиши описание в data/skills-top.json)_",
+      "desc": "Официальный скилл Microsoft для разбора сбоев в Azure. Поддерживает App Service, Functions, Container Apps, AKS, виртуальные машины, Event Hubs и Service Bus. Сначала проверяет состояние ресурса, затем изучает логи, метрики и последние изменения. Если доступа к облаку нет, разбирает присланные логи. Бери, только если твои сервисы работают в Azure.",
       "count": 932700
     },
     {

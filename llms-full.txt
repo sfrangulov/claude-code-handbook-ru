@@ -22,7 +22,7 @@ CI gate: node scripts/build-readme.mjs --check
 
 Ежедневные разборы и обзоры релизов — в Telegram [@cc_consultant](https://t.me/cc_consultant). Связь и консультации: [@sfrangulov](https://t.me/sfrangulov).
 
-**Полный каталог без отбора (1411 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
+**Полный каталог без отбора (1413 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
 
 > 📄 **[Шпаргалка на 1 страницу A4 →](https://sfrangulov.github.io/claude-code-handbook-ru/)** Все горячие клавиши, слэш-команды, MCP, память, рабочие процессы, скиллы, агенты и CLI-флаги на одном листе. Скачай [готовый PDF](./cheatsheet/cheatsheet.pdf) или распечатай страницу сам через `⌘P`.
 
@@ -196,7 +196,7 @@ Anthropic свёл опыт команд к циклу **модель угроз
 
 Скиллы — это наборы инструкций для повторяющихся задач. Claude подгружает нужный скилл, когда задача подходит под его описание. Например, для разработки через тесты (TDD), проверки кода или поиска проблем с производительностью. См. [официальное руководство](https://code.claude.com/docs/en/skills).
 
-> 📂 Полный каталог: **[165 записей →](./catalog/skills.md)**
+> 📂 Полный каталог: **[166 записей →](./catalog/skills.md)**
 
 ### Топ-15 скиллов (skills.sh)
 
@@ -217,7 +217,7 @@ Anthropic свёл опыт команд к циклу **модель угроз
 | [vercel-labs/agent-skills@vercel-react-best-practices](https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | Рекомендации Vercel по производительности React/Next.js: правильные границы между клиентом и RSC, кэширование, уменьшение размера бандла. Подключай в любом Next.js-проекте. | **1.0M** |
 | [vercel-labs/agent-skills@web-design-guidelines](https://skills.sh/vercel-labs/agent-skills/web-design-guidelines) | Чек-лист для проверки по Web Interface Guidelines: доступность, размеры областей нажатия, рамки фокуса. Используй для ревью интерфейса перед коммитом. | **1.0M** |
 | [microsoft/azure-skills@microsoft-foundry](https://skills.sh/microsoft/azure-skills/microsoft-foundry) | Официальный скилл Microsoft для работы с Microsoft Foundry: создаёт проект и ресурсы, разворачивает модели и агентов, запускает оценки и fine-tuning, разбирается с квотами и правами доступа. Нужен Azure Developer CLI (`azd`), расширение `microsoft.foundry` скилл при первом запуске ставит сам. Бери, только если строишь агентов или разворачиваешь модели в Azure: для обычного деплоя в Azure у Microsoft есть отдельные скиллы. | **939K** |
-| [microsoft/azure-skills@azure-diagnostics](https://skills.sh/microsoft/azure-skills/azure-diagnostics) | _(новый в топе, допиши описание в data/skills-top.json)_ | **933K** |
+| [microsoft/azure-skills@azure-diagnostics](https://skills.sh/microsoft/azure-skills/azure-diagnostics) | Официальный скилл Microsoft для разбора сбоев в Azure. Поддерживает App Service, Functions, Container Apps, AKS, виртуальные машины, Event Hubs и Service Bus. Сначала проверяет состояние ресурса, затем изучает логи, метрики и последние изменения. Если доступа к облаку нет, разбирает присланные логи. Бери, только если твои сервисы работают в Azure. | **933K** |
 | [mattpocock/skills@research](https://skills.sh/mattpocock/skills/research) | Отдаёт исследование вопроса фоновому агенту, а ты продолжаешь работать. Агент опирается только на первоисточники (официальную документацию, исходный код, спецификации) и сохраняет выводы со ссылками в Markdown-файл в репозитории. Бери, когда нужно собрать факты об API или библиотеке, не тратя на чтение основной контекст. | **932K** |
 
 **Источник:** [рейтинг skills.sh](https://skills.sh) — число установок быстро растёт, данные актуальны на момент последнего обновления. Автообновление: `node scripts/refresh-top-skills.mjs --write && node scripts/build-readme.mjs`.
@@ -285,7 +285,6 @@ Anthropic свёл опыт команд к циклу **модель угроз
 - [blader/humanizer](https://github.com/blader/humanizer) — Убирает из текста признаки ИИ по 26 шаблонам из руководства Википедии Signs of AI writing, сохраняя смысл. Шаблоны и примеры рассчитаны на английский. Обходить детекторы ИИ не пытается, и автор об этом говорит прямо. Установка: `/plugin marketplace add blader/humanizer`, затем `/plugin install humanizer@humanizer`. 82k⭐.
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Видео из HTML, CSS и анимаций: агент планирует ролик, пишет HTML, проверяет его и рендерит MP4 с воспроизводимым результатом. Семь скиллов, главный — `/hyperframes`; в октябре в него вошли прежде отдельные hyperframes-animation и hyperframes-creative. Установка: `claude plugin marketplace add heygen-com/hyperframes`, затем `claude plugin install hyperframes@hyperframes`. 110k⭐.
 - [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) — CAD для агента: 3D-модели в STEP, GLB, STL и 3MF, проверка возможности изготовления, чертежи и отправка в сервисы 3D-печати, обработки листового металла и обработки на станках с ЧПУ. Работает локально через uv. По умолчанию отправляет анонимную статистику; её сбор отключается командой `uvx cadgen telemetry off`. 23k⭐.
-- [abdumutalipabay0/itwalks](https://github.com/abdumutalipabay0/itwalks) — Агент рисует небольшого шагающего робота по одному сообщению, а скилл ищет ему походку в симуляторе MuJoCo на обычном ноутбуке и проверяет её в 100 мирах: скользкий пол, слабые сервоприводы, люфт, просевшая батарея. На выходе 3D-страница, видео и программа для Arduino, ESP32 или Raspberry Pi Pico. Когда брать: хочешь узнать, пойдёт ли робот, до покупки деталей. Когда не брать: колёса, дроны, манипуляторы, человекоподобные роботы в полный рост. Это только симуляция, живого робота по ней ещё никто не собрал. Документация и страницы на английском. Нужен uv или Python 3.11. Установка: `npx skills add abdumutalipabay0/itwalks`. Проект появился 23 декабря 2026 года, лицензия MIT.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) — 3D-моделирование для агента без Blender: один бинарник на Rust меньше 2 МБ (или WASM из npm), MCP-сервер с четырьмя инструментами и CLI. Модель задаётся короткой цепочкой операций вроде `box(4, 2, 0.4) | bevel | cut(cyl(0.5, 1))`, а рёбра и грани выбираются по их роли в модели (`top_rim`, `vertical`) вместо номеров вершин. Булевы операции дают замкнутую сетку. Инструмент проверяет толщину стенок и зазоры между деталями, рендерит PNG в четырёх ракурсах без GPU, строит чертёж в SVG и экспортирует модели в GLB, STL, 3MF, OBJ и STEP. В STEP плоскости, цилиндры, конусы, сферы и торы передаются настоящими поверхностями, а деформированные и импортированные сетки уходят плоскими гранями. Произвольных NURBS-поверхностей нет: для таких деталей под станок с ЧПУ подойдёт text-to-cad на OpenCASCADE. По замеру автора, на шести задачах с точными размерами Claude Opus 5.5 с первой попытки решил 6 из 6, а через `bpy` из Blender справился с 4 из 6. На ответ ушло в 12 раз меньше токенов. Телеметрии в коде нет, лицензия GPL-3.0, проект появился 2 декабря 2026 года под именем forma. Установка: `claude mcp add sculta -- npx -y -p sculta-3d sculta-mcp`. Для работы без MCP можно взять `SKILL.md` из репозитория. 32k⭐.
 - [morluto/rea](https://github.com/morluto/rea) — MCP-сервер и скилл для реверс-инжиниринга: агент без исходников разбирает нативные бинарники, JS- и Electron-приложения, сборки .NET и сайты, объясняет, как устроена функция, и прикладывает доказательства. Для нативного кода нужен Hopper, Ghidra или IDA. Оговорка: в [треде на r/ClaudeCode](https://www.reddit.com/r/ClaudeCode/comments/1xbtl8w/) пишут, что на таких задачах у Claude срабатывают защитные ограничения и он обрывает работу. Установка: `npx rea-agents setup`. 504k⭐.
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark) — Дизайн-скилл от Together AI для борьбы с шаблонной «нейросетевой» вёрсткой: агент выбирает одну из 50 тем, строит страницу вокруг действия, которое должен совершить посетитель, проверяет её линтером `sloplint` в браузере на восьми ширинах экрана и отдаёт на ревью субагенту с чистым контекстом. Линтер ловит типичные признаки: надзаголовок над каждым блоком, подписи капслоком, одно цветное слово в заголовке. Для готовых страниц есть `/hallmark redesign <path>` с сохранением контента и обработчиков и `/hallmark audit <path>`, который только выдаёт отчёт. Установка: `npx skills add nutlope/hallmark -g` или плагином: `/plugin marketplace add nutlope/hallmark`, затем `/plugin install hallmark@hallmark`. Нужен Node 18+, для браузерных проверок — Chrome и `puppeteer-core`; генерация картинок необязательна и работает через платный API Together. 60k⭐.
@@ -599,7 +598,7 @@ Evals помогают проверить, стал ли агент работа
 - [disler/claude-code-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery) — Разбор восьми базовых событий с готовыми обработчиками. По-прежнему самый подробный набор примеров. 3.9k⭐, но обновлений нет с марта 2026 года: события команд агентов вроде `TeammateIdle` и `TaskCompleted` не описаны.
 - [GowayLee/cchooks](https://github.com/GowayLee/cchooks) — Python-SDK: разбор входного JSON с типизацией и коды возврата вместо ручного разбора stdin. Не обновляется с апреля 2026 года.
 - [parthh01/sphinx](https://github.com/parthh01/sphinx) — Проверка понимания перед push: Git ждёт, пока ты ответишь на вопросы о том, как работают твои изменения и какие сбои в них возможны. Вопросы задаёт отдельная модель, которая видит коммит, но не диалог, в котором писался код. Ставится глобально через `core.hooksPath` и сразу проверяет push в `main` и `master` во всех репозиториях; изменённый код отправляется провайдеру этой модели. Автор прямо пишет, что это тренировка, а не защита. 487⭐.
-- [rfc1180/englessias](https://github.com/rfc1180/englessias) — Локальный офлайн-словарь проектов и хук `UserPromptSubmit` для Claude Code и Codex CLI (один Go-бинарник без зависимостей). Узнаёт проектные названия, термины и рабочие фразы в падежах, транслите, сбитой раскладке и ошибках диктовки («события в постхоге» → PostHog) и подкладывает агенту только сработавшие записи — смысл, путь к файлу или ссылку, не меняя запрос и не загружая весь справочник; контекстные исключения отсекают омонимы. Словарь можно вести через `englessias remember`, собирать из локальной истории чатов (`audit` / `study`, источники задаются явно) или начать с готового русского IT-словаря, проверять на регрессии (`verify`) и экспортировать в диктовщики (`vocab-txt`) и другие агенты (`rules-md`). Подключается плагином или вручную в `~/.claude/settings.json`.
+- [rfc1180/englessias](https://github.com/rfc1180/englessias) — Локальный хук `UserPromptSubmit` для Claude Code и Codex CLI. Находит в запросе названия из личного словаря, даже если ты их просклонял, написал транслитом, набрал в другой раскладке или диктовка исказила слово. Например, в запросе «события в постхоге» узнаёт PostHog. Добавляет к запросу путь к файлу или ссылку из словарной статьи. В сеть не ходит. Словарь пополняешь командой `englessias remember` или берёшь готовый русский на 40 терминов. На двусмысленных словах может ошибиться: в тесте автора на вопрос о горьком редисе предложил документацию Redis. Хук подключаешь вручную в `~/.claude/settings.json`.
 
 ### Наблюдение за работой агента — дашборды на основе хуков
 
@@ -737,7 +736,7 @@ claude plugin validate claude-code-playground/claude-code/mods/blast-radius
 
 [Model Context Protocol](https://modelcontextprotocol.io/) — стандарт для подключения внешних инструментов к LLM. Все MCP-серверы работают в Claude Code, Claude Desktop и Cursor.
 
-> 📂 Полный каталог: **[810 записей →](./catalog/mcp-servers.md)** — собран из [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) и официального реестра.
+> 📂 Полный каталог: **[811 записей →](./catalog/mcp-servers.md)** — собран из [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) и официального реестра.
 
 > **Правило из практики:** пять хорошо подобранных MCP-серверов лучше двадцати, но причина не та, которую обычно называют.
 >
@@ -861,7 +860,7 @@ claude plugin validate claude-code-playground/claude-code/mods/blast-radius
 - [kelviq/tare](https://github.com/kelviq/tare) — Скилл, который учит Claude Code читать собственные логи запросов. Спрашиваешь обычными словами, например «почему вчера кончился лимит», и он разбирает, куда ушли токены. Без аккаунтов и настройки: `npx skills add kelviq/tare -g -y --copy --agent claude-code`. 297⭐.
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) — Плагин Microsoft Research и UC Berkeley для Claude Code, Codex, Copilot CLI и Pi учится на прошлых сессиях в репозитории. Он отключает инструменты, которыми агент там не пользуется. В Claude Code для этого добавляется запрет в `.claude/settings.local.json`. Если агент ходит по кругу, модель-судья подсказывает ему сменить подход. По желанию плагин запоминает факты о проекте, например рабочую команду запуска тестов. По замеру авторов на 277 задачах SWE-Bench, средняя стоимость в пяти связках агента и модели снизилась на 18,4–30,9%. Доля решённых задач выросла в четырёх связках из пяти. У Claude Code с Opus 4.8 она упала на один процентный пункт. Для установки из локального клона выполни `claude plugin marketplace add $PWD/TokenEconomizer`, затем `claude plugin install tokeneconomizer@tokeneconomizer`. Плагин проверяли на Claude Code 2.1.300–2.1.329. 8k⭐.
 - [jazzenchen/agent-hud-open](https://github.com/jazzenchen/agent-hud-open) — Приложение для macOS и Windows показывает квоты, расход токенов и сессии Claude Code, Codex и ещё 25 агентов у «чёлки» MacBook или на краю экрана. Для Linux есть предварительная версия. Цвет подсветки зависит от того, сколько квоты уже израсходовано. При наведении видны скорость расхода и время обновления лимита. В статистике токены разбиты по агентам, моделям, сессиям и ходам, а примерная стоимость рассчитана по ценам API. На запросы разрешений и вопросы агента можно отвечать прямо в панели. В сборке из исходников хуков пока нет. Подтверждения и переписка с iPhone и Apple Watch, а также доступ из-за пределов домашней сети доступны только по подписке. Для установки подойдут `brew install --cask jazzenchen/tap/agent-hud` или `npx @agenthud/install`. 1.5k⭐.
-- [yanstd888/9routerx](https://github.com/yanstd888/9routerx) — Локальный LLM-шлюз и оптимизатор токенов на Go в одном бинарнике (`127.0.0.1:20128`): трансляция протоколов Anthropic/OpenAI/Gemini для Claude Code, обратимое сжатие контекста, резервирование провайдеров, бюджеты на ключ и 248 бесплатных моделей. 419⭐.
+- [yanstd888/9routerx](https://github.com/yanstd888/9routerx) — Локальный шлюз между Claude Code, Codex или Cursor и моделями разных провайдеров. Всё в одном исполняемом файле на Go, есть веб-панель. Шлюз сжимает вывод инструментов, кеширует повторные запросы, ограничивает расходы по каждому ключу в долларах в день, а при сбое у одного провайдера переключается на следующего. ⚠️ С подписками осторожнее: через OAuth шлюз может расходовать лимиты аккаунтов с подпиской, а режим `claude-web` использует cookie с claude.ai и, как пишет сам автор, нарушает правила Anthropic (по умолчанию этот режим выключен). Подключай провайдеров по API-ключам и задай `ROUTER_MASTER_KEY`: без него учётные данные хранятся в открытом виде. 422⭐.
 
 ### Как считать и снижать расходы
 
@@ -1099,14 +1098,14 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Здесь собраны ссылки из нескольких публичных подборок. Если ищешь инструмент для редкой задачи, загляни в каталог. Качество проектов разное; мои рекомендации собраны в [главном README](../README.md).
 
-**Всего записей: 1411.**
+**Всего записей: 1413.**
 
 ## Разделы
 
 | Раздел | Описание | Записей |
 |---|---|---:|
-| [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 810 |
-| [Скиллы](./skills.md) | скиллы под конкретные задачи | 165 |
+| [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 811 |
+| [Скиллы](./skills.md) | скиллы под конкретные задачи | 166 |
 | [Sub-agents](./subagents.md) | специализированные субагенты | 148 |
 | [Плагины](./plugins.md) | упаковка скиллов, субагентов и MCP в один артефакт | 17 |
 | [Hooks](./hooks.md) | связанные проекты и идеи | 8 |
@@ -1455,7 +1454,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 810.
+**Записей:** 811.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -1937,6 +1936,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [Michael2150/flamerobin-mcp-server](https://github.com/Michael2150/flamerobin-mcp-server)
 - [MikeRecognex/mcp-codebase-index](https://github.com/MikeRecognex/mcp-codebase-index)
 - [MikkoParkkola/mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway)
+- [mikrotik-mcp/mikrotik-mcp](https://github.com/mikrotik-mcp/mikrotik-mcp)
 - [MindscapeHQ/server-raygun](https://github.com/MindscapeHQ/mcp-server-raygun)
 - [minhyeoky/mcp-server-ledger](https://github.com/minhyeoky/mcp-server-ledger)
 - [MladenSU/cli-mcp-server](https://github.com/MladenSU/cli-mcp-server)
@@ -2376,7 +2376,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Скилл подгружается автоматически, когда задача попадает под его описание — поэтому имеет смысл накопить несколько узкоспециализированных, а не один универсальный.
 
-**Записей:** 165.
+**Записей:** 166.
 
 📌 Курируемая подборка — в [главном README](../README.md#skills). Здесь — широкая выборка для поиска и SEO.
 
@@ -2384,6 +2384,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 ---
 
+- [abdumutalipabay0/itwalks](https://github.com/abdumutalipabay0/itwalks)
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
 - [add-skill](https://github.com/vercel-labs/skills)
 - [advertising-skills](https://github.com/realkimbarrett/advertising-skills)

@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Скилл подгружается автоматически, когда задача попадает под его описание — поэтому имеет смысл накопить несколько узкоспециализированных, а не один универсальный.
 
-**Записей:** 165.
+**Записей:** 166.
 
 📌 Курируемая подборка — в [главном README](../README.md#skills). Здесь — широкая выборка для поиска и SEO.
 
@@ -17,6 +17,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 ---
 
+- [abdumutalipabay0/itwalks](https://github.com/abdumutalipabay0/itwalks)
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
 - [add-skill](https://github.com/vercel-labs/skills)
 - [advertising-skills](https://github.com/realkimbarrett/advertising-skills)
