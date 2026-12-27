@@ -1,11 +1,12 @@
 name: Data + docs PR gate
 
 # Runs on PRs that touch data/, *.template.md, generated *.md, or generator
-# scripts. Three gates, in order — earliest failure shows up first:
+# scripts. Four gates, in order — earliest failure shows up first:
 #   1. validate-data: structural shape of every entry (data + data/catalog)
 #   2. lint-data:     style rules (no marketing, no self-name, single line)
 #   3. build-readme --check: every generated *.md (README + catalog/) must
 #                            equal the committed file
+#   4. build-site:    every README section has a page, no broken inner links
 #
 # Security note: no untrusted event input is interpolated into run: commands.
 
@@ -21,6 +22,11 @@ on:
       - 'llms.txt'
       - 'llms-full.txt'
       - 'scripts/build-readme.mjs'
+      - 'scripts/build-site.mjs'
+      - 'scripts/lib/**'
+      - 'site/**'
+      - 'docs/**'
+      - 'cheatsheet/**'
       - 'scripts/validate-data.mjs'
       - 'scripts/lint-data.mjs'
       - '.github/workflows/readme-gen.yml'
@@ -47,3 +53,7 @@ jobs:
 
       - name: Verify README.md is in sync with template + data
         run: node scripts/build-readme.mjs --check
+
+      # Собирает сайт и проверяет внутренние ссылки. Публикует его pages.yml.
+      - name: Build site
+        run: node scripts/build-site.mjs

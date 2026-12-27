@@ -11,7 +11,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Записей:** <!-- @count:catalog/ecosystem.items -->.
 
-📌 Курируемая подборка — в [главном README](../README.md). Здесь — широкая выборка для поиска и SEO.
+📌 Отобранные записи с описаниями — в [основном справочнике](../README.md). Здесь собрано всё без отбора.
 
 [← Индекс каталога](./README.md)
 

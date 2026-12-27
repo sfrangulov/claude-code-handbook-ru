@@ -9,3 +9,5 @@ node_modules/
 .beads-credential-key
 .beads/.auto-import-issues.jsonl
 .beads.gate.lock
+_site/
+.playwright-mcp/

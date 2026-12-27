@@ -1,15 +1,28 @@
-name: Cheatsheet → GitHub Pages
+name: Site → GitHub Pages
 
-# Публикует шпаргалку на https://sfrangulov.github.io/claude-code-handbook-ru/
-# Это ссылка в поле Website репозитория. На сайт уходят только index.html,
-# PDF и картинка-превью: README и исходник карточки там не нужны.
+# Публикует сайт справочника на https://sfrangulov.github.io/claude-code-handbook-ru/
+# Это ссылка в поле Website репозитория. Сайт собирает scripts/build-site.mjs
+# из README.md, docs/, catalog/ и data/, шпаргалка лежит в cheatsheet/.
 
 on:
   push:
     branches: [main]
     paths:
+      - 'README.md'
+      - 'docs/**'
+      - 'catalog/**.md'
+      - 'data/**'
+      - 'llms*.txt'
       - 'cheatsheet/**'
+      - 'site/**'
+      - 'scripts/build-site.mjs'
+      - 'scripts/lib/**'
       - '.github/workflows/pages.yml'
+  # readme-auto-regen коммитит от имени бота, такой пуш сам workflow не запускает.
+  workflow_run:
+    workflows: ['Auto-regenerate docs on main']
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -23,17 +36,22 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
-      - name: Collect site
-        run: |
-          mkdir _site
-          cp cheatsheet/index.html cheatsheet/cheatsheet.pdf cheatsheet/og.png _site/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Build site
+        run: node scripts/build-site.mjs _site
 
       - uses: actions/configure-pages@v5
 

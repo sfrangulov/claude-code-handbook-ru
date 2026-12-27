@@ -11,7 +11,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Записей:** <!-- @count:catalog/hooks.items -->.
 
-📌 Курируемая подборка — в [главном README](../README.md#hooks). Здесь — широкая выборка для поиска и SEO.
+📌 Отобранные записи с описаниями — в [основном справочнике](../README.md#hooks). Здесь собрано всё без отбора.
 
 [← Индекс каталога](./README.md)
 
