@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Плагин — упаковка скиллов, субагентов, hooks и MCP-серверов в один артефакт. Ставится через `/plugin marketplace add <repo>`.
 
-**Записей:** 17.
+**Записей:** 18.
 
 📌 Курируемая подборка — в [главном README](../README.md#plugins). Здесь — широкая выборка для поиска и SEO.
 
@@ -17,6 +17,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 ---
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat)
 - [ashlr-plugin](https://github.com/ashlrai/ashlr-plugin)
 - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins)
 - [CCPlugins](https://github.com/brennercruvinel/CCPlugins)
