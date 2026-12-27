@@ -297,8 +297,8 @@
     <div class="header">
       <h1>Claude Code — шпаргалка<span class="sub">CLI-агент Anthropic, всё на одну страницу</span></h1>
       <div class="header-meta">
-        <span class="v">соответствует Claude Code 2.1.331</span><br>
-        обновлено: 2026-11-24 ·<a href="https://github.com/sfrangulov/claude-code-handbook-ru">handbook-ru</a>
+        <span class="v">соответствует Claude Code 2.1.358</span><br>
+        обновлено: 2026-12-27 ·<a href="https://github.com/sfrangulov/claude-code-handbook-ru">handbook-ru</a>
       </div>
     </div>
 
@@ -329,6 +329,7 @@
           <div class="row"><span class="key"><span class="keycap">⇧</span><span class="keycap">Tab</span></span><span class="desc">цикл permission mode</span></div>
           <div class="row"><span class="key"><span class="keycap">⌥</span><span class="keycap">P</span></span><span class="desc">сменить модель</span></div>
           <div class="row"><span class="key"><span class="keycap">⌥</span><span class="keycap">O</span></span><span class="desc">fast mode вкл/выкл</span></div>
+          <div class="row"><span class="key"><span class="keycap">⇧</span><span class="keycap">↑</span> <span class="keycap">⇧</span><span class="keycap">↓</span></span><span class="desc">effort выше · ниже&nbsp;<span class="badge-new">NEW</span></span></div>
 
           <div class="sub-header">Ввод</div>
           <div class="row"><span class="key">\<span class="keycap">Enter</span></span><span class="desc">новая строка (быстро)</span></div>
@@ -366,7 +367,7 @@
           <div class="sub-header">Конфиг</div>
           <div class="row"><span class="key">/config</span><span class="desc">открыть settings</span></div>
           <div class="row"><span class="key">/model [name]</span><span class="desc">сменить модель (←→ effort)</span></div>
-          <div class="row"><span class="key">/fast [on|off]</span><span class="desc">fast mode: Fable 5.2, Opus 5.5</span></div>
+          <div class="row"><span class="key">/fast [on|off]</span><span class="desc">Fable 5.2, Opus 5.5 (не 5.6)</span></div>
           <div class="row"><span class="key">/theme · /color</span><span class="desc">тема · цвет промпт-бара</span></div>
           <div class="row"><span class="key">/tui fullscreen</span><span class="desc">отрисовка без мерцания&nbsp;<span class="badge-prev">preview</span></span></div>
           <div class="row"><span class="key">/permissions</span><span class="desc">просмотр/правка permissions</span></div>
@@ -399,7 +400,8 @@
           <div class="row"><span class="key">/usage · /cost · /stats</span><span class="desc">расход и лимиты плана</span></div>
           <div class="row"><span class="key">/schedule</span><span class="desc">облачные задачи по расписанию</span></div>
           <div class="row"><span class="key">/security-review</span><span class="desc">security-аудит изменений</span></div>
-          <div class="row"><span class="key">/code-review [ultra]</span><span class="desc">баги в ветке или PR; ultra — облачный</span></div>
+          <div class="row"><span class="key">/code-review</span><span class="desc">баги; ultra — облако, --stack — цепочка</span></div>
+          <div class="row"><span class="key">/eval-builder</span><span class="desc">проверить ревью на старых PR&nbsp;<span class="badge-new">NEW</span></span></div>
           <div class="row"><span class="key">/ship · /steward</span><span class="desc">PR до зелёного CI&nbsp;<span class="badge-new">NEW</span></span></div>
           <div class="row"><span class="key">/feedback</span><span class="desc">отзыв или баг-репорт</span></div>
           <div class="row"><span class="key">/help</span><span class="desc">помощь и список команд</span></div>
@@ -470,7 +472,7 @@
           <div class="row"><span class="key">auto mode</span><span class="desc">по умолчанию: решает классификатор</span></div>
 
           <div class="sub-header">Thinking и effort</div>
-          <div class="row"><span class="key"><span class="keycap">⌥</span><span class="keycap">T</span></span><span class="desc">thinking on/off; у 5.5 и Fable всегда вкл</span></div>
+          <div class="row"><span class="key"><span class="keycap">⌥</span><span class="keycap">T</span></span><span class="desc">thinking on/off; у 5.5+ и Fable всегда вкл</span></div>
           <div class="row"><span class="key">"ultrathink"</span><span class="desc">xhigh effort на ход</span></div>
           <div class="row"><span class="key">/effort</span><span class="desc">low…xhigh·max·auto (⌃→ в /model)</span></div>
 
@@ -479,6 +481,7 @@
           <div class="row"><span class="key">cost-optimize</span><span class="desc">аудит расхода приложения на API&nbsp;<span class="badge-new">NEW</span></span></div>
           <div class="row"><span class="key">hillclimb</span><span class="desc">поиск модель × effort на евале&nbsp;<span class="badge-new">NEW</span></span></div>
           <div class="row"><span class="key">latency-optimize</span><span class="desc">где API-код тормозит</span></div>
+          <div class="row"><span class="key">harness-audit</span><span class="desc">старьё в коде обвязки&nbsp;<span class="badge-new">NEW</span></span></div>
 
           <div class="sub-header">Git worktrees</div>
           <div class="row"><span class="key">--worktree name</span><span class="desc">изолированная ветка на фичу</span></div>
@@ -552,7 +555,7 @@
           <div class="row"><span class="key">ANTHROPIC_API_KEY</span><span class="desc">API-ключ</span></div>
           <div class="row"><span class="key">ANTHROPIC_MODEL</span><span class="desc">модель по умолчанию (fable · opus · sonnet)</span></div>
           <div class="row"><span class="key">CLAUDE_CODE_EFFORT_LEVEL</span><span class="desc">low…xhigh/max (CLAUDE_EFFORT — текущий)</span></div>
-          <div class="row"><span class="key">MAX_THINKING_TOKENS</span><span class="desc">0 = выкл (не у 5.5 и Fable)</span></div>
+          <div class="row"><span class="key">MAX_THINKING_TOKENS</span><span class="desc">0 = выкл (не у 5.5+ и Fable)</span></div>
         </div>
       </div>
 

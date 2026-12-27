@@ -297,6 +297,10 @@
       "url": "https://github.com/j4rk0r/claude-skills"
     },
     {
+      "name": "Jakubantalik/transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev"
+    },
+    {
       "name": "janestreet/agent_skills",
       "url": "https://github.com/janestreet/agent_skills"
     },
@@ -323,6 +327,10 @@
     {
       "name": "last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic"
     },
     {
       "name": "Leonxlnx/earshot",
@@ -371,6 +379,10 @@
     {
       "name": "md2wechat",
       "url": "https://github.com/geekjourneyx/md2wechat-skill"
+    },
+    {
+      "name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills"
     },
     {
       "name": "MiniMax-AI/skills",
@@ -643,6 +655,10 @@
     {
       "name": "webgpu-claude-skill",
       "url": "https://github.com/dgreenheck/webgpu-claude-skill"
+    },
+    {
+      "name": "wondelai/skills",
+      "url": "https://github.com/wondelai/skills"
     },
     {
       "name": "x-article-publisher-skill",

@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Скилл подгружается автоматически, когда задача попадает под его описание — поэтому имеет смысл накопить несколько узкоспециализированных, а не один универсальный.
 
-**Записей:** 166.
+**Записей:** 170.
 
 📌 Курируемая подборка — в [главном README](../README.md#skills). Здесь — широкая выборка для поиска и SEO.
 
@@ -91,6 +91,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill)
 - [iterationlayer/skills](https://github.com/iterationlayer/skills)
 - [j4rk0r/claude-skills](https://github.com/j4rk0r/claude-skills)
+- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
 - [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
 - [jmanico/grim-prompter](https://github.com/jmanico/grim-prompter)
 - [K-Dense-AI/claude-skills-mcp](https://github.com/K-Dense-AI/claude-skills-mcp)
@@ -98,6 +99,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [Karpathy Guidelines](https://github.com/swarmclawai/andrej-karpathy-skills)
 - [Landing](https://sky-lv.github.io/awesome-openclaw-skills)
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill)
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 - [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)
 - [linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
 - [logo-generator-skill](https://github.com/op7418/logo-generator-skill)
@@ -110,6 +112,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [marketingskills](https://github.com/coreyhaines31/marketingskills)
 - [mattpocock skills](https://github.com/mattpocock/skills)
 - [md2wechat](https://github.com/geekjourneyx/md2wechat-skill)
+- [MengTo/Skills](https://github.com/MengTo/Skills)
 - [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills)
 - [n8n-skills](https://github.com/czlonkowski/n8n-skills)
 - [nano-banana-pro-prompts-recommend-skill](https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill)
@@ -178,6 +181,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [Weaponizing Claude Code Skills](https://medium.com/@yossifqassim/weaponizing-claude-code-skills-from-5-5-to-remote-shell-a14af2d109c9)
 - [web-quality-skills](https://github.com/addyosmani/web-quality-skills)
 - [webgpu-claude-skill](https://github.com/dgreenheck/webgpu-claude-skill)
+- [wondelai/skills](https://github.com/wondelai/skills)
 - [x-article-publisher-skill](https://github.com/wshuyi/x-article-publisher-skill)
 - [x-research-skill](https://github.com/rohunvora/x-research-skill)
 - [XVARY Stock Research](https://github.com/xvary-research/claude-code-stock-analysis-skill)

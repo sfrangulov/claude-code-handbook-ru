@@ -239,7 +239,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [run-claude-docker](https://github.com/icanhasjonas/run-claude-docker)
 - [Settings > Capabilities](https://claude.ai/settings/capabilities)
 - [skill-graveyard](https://github.com/sfrangulov/skill-graveyard)
-- [smarzban/herdr-file-viewer](https://github.com/smarzban/herdr-file-viewer)
+- [smarzban/file-viewer](https://github.com/smarzban/file-viewer)
 - [spec-based-claude-code](https://github.com/papaoloba/spec-based-claude-code)
 - [spyrae/claude-concilium](https://github.com/spyrae/claude-concilium)
 - [SuperClaude](https://github.com/SuperClaude-Org/SuperClaude_Framework)
