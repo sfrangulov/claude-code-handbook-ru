@@ -27,14 +27,14 @@ CI gate: node scripts/build-readme.mjs --check
 
 ## Недавно добавлено
 
-- [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/) — Лидия Халли из Anthropic объясняет, как за год изменились рекомендации по работе с Claude Code. [Harness](#harness-обвязка), 27 декабря.
-- [LeaderboardCoup: 10 000 вредоносных скиллов на skills.sh](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) — JFrog нашла в каталоге skills.sh около 10 тысяч поддельных скиллов с теми же именами, что и у популярных. [Безопасность](#безопасность-и-корпоративное-использование), 27 декабря.
-- [emilkowalski/skills](https://github.com/emilkowalski/skills) — Скиллы для интерфейсов и анимации от Эмиля Ковальски, автора библиотеки уведомлений Sonner. [Skills](#skills), 27 декабря.
-- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — Больше 130 файлов `DESIGN.md`, составленных по сайтам Claude, Vercel, Linear, Stripe и других известных продуктов. [Шаблоны](#шаблоны-claudemd), 27 декабря.
-- [Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/) — Эдди Османи сравнивает Opus 5.6 и Opus 5.5 на одинаковых промптах. [Harness](#harness-обвязка), 27 декабря.
-- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — Помогает создать API-клиент для сайта. [Skills](#skills), 27 декабря.
-- [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/) — Лэнс Мартин из Anthropic перечисляет приёмы, которые раньше помогали агентам, а теперь мешают. [Harness](#harness-обвязка), 27 декабря.
-- [latent-spaces/brag](https://github.com/latent-spaces/brag) — Команда `/brag` делает из готового проекта короткий ролик к запуску, подбирает музыку и готовит текст для публикации. [Skills](#skills), 27 декабря.
+- [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/) — Лидия Халли из Anthropic объясняет, как за год изменились рекомендации по работе с Claude Code. [Harness](#harness-обвязка), 28 декабря.
+- [LeaderboardCoup: 10 000 вредоносных скиллов на skills.sh](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) — JFrog нашла в каталоге skills.sh около 10 тысяч поддельных скиллов с теми же именами, что и у популярных. [Безопасность](#безопасность-и-корпоративное-использование), 28 декабря.
+- [emilkowalski/skills](https://github.com/emilkowalski/skills) — Скиллы для интерфейсов и анимации от Эмиля Ковальски, автора библиотеки уведомлений Sonner. [Skills](#skills), 28 декабря.
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — Больше 130 файлов `DESIGN.md`, составленных по сайтам Claude, Vercel, Linear, Stripe и других известных продуктов. [Шаблоны](#шаблоны-claudemd), 28 декабря.
+- [Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/) — Эдди Османи сравнивает Opus 5.6 и Opus 5.5 на одинаковых промптах. [Harness](#harness-обвязка), 28 декабря.
+- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — Помогает создать API-клиент для сайта. [Skills](#skills), 28 декабря.
+- [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/) — Лэнс Мартин из Anthropic перечисляет приёмы, которые раньше помогали агентам, а теперь мешают. [Harness](#harness-обвязка), 28 декабря.
+- [latent-spaces/brag](https://github.com/latent-spaces/brag) — Команда `/brag` делает из готового проекта короткий ролик к запуску, подбирает музыку и готовит текст для публикации. [Skills](#skills), 28 декабря.
 
 ## Содержание
 
