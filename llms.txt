@@ -1,13 +1,13 @@
 # Claude Code Handbook на русском
 
-> Курируемая подборка ресурсов для Claude Code (CLI-агент Anthropic): skills, sub-agents, plugins, hooks, MCP-серверы, CLAUDE.md шаблоны и русскоязычные гайды. Полный сырой каталог — 1412 записей по типам; верхний слой в README — то, что реально применяется в клиентских проектах либо массово проверено сообществом по install-count.
+> Курируемая подборка ресурсов для Claude Code (CLI-агент Anthropic): skills, sub-agents, plugins, hooks, MCP-серверы, CLAUDE.md шаблоны и русскоязычные гайды. Полный сырой каталог — 1416 записей по типам; верхний слой в README — то, что реально применяется в клиентских проектах либо массово проверено сообществом по install-count.
 
 Поддерживается @sfrangulov; ежедневные разборы релизов в Telegram-канале @cc_consultant.
 Формат файла — спецификация https://llmstxt.org.
 
 ## Каталог по типам
 
-- [Skills (166 записей)](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/catalog/skills.md): переиспользуемые наборы инструкций — Claude подгружает их по триггеру
+- [Skills (170 записей)](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/catalog/skills.md): переиспользуемые наборы инструкций — Claude подгружает их по триггеру
 - [Sub-agents (147 записей)](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/catalog/subagents.md): параллельные экземпляры Claude со своим контекстом
 - [Plugins (17 записей)](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/catalog/plugins.md): упаковка скиллов / субагентов / MCP / hooks в один артефакт
 - [Hooks (8 записей)](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/catalog/hooks.md): shell-команды на события сессии (формат, безопасность, нотификации)
@@ -20,7 +20,7 @@
 - [README](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/README.md): курируемый верхний слой с разделами Skills / Sub-agents / Plugins / Hooks / MCP / Templates
 - [Шпаргалка на одну страницу (HTML + PDF)](https://sfrangulov.github.io/claude-code-handbook-ru/): печатная reference-карточка A4 portrait — горячие клавиши, слэш-команды, MCP, память, workflows, CLI-флаги
 - [Quickstart за 10 минут](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/README.md#quickstart-за-10-минут): минимальный setup (claude + superpowers + 2 MCP)
-- [Встроенные возможности Claude Code](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/README.md#встроенные-возможности-claude-code): карта встроенных функций (auto mode, /goal, /ship и Claude Ship, Code Mode, сжатие при простое, onFailure у хуков, Projects, channels) со ссылками на русскую документацию, сверено с 2.1.331
+- [Встроенные возможности Claude Code](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/README.md#встроенные-возможности-claude-code): карта встроенных функций (auto mode, /goal, /ship и Claude Ship, Code Mode, сжатие при простое, onFailure у хуков, Projects, channels, REVIEW.md и /eval-builder, что проверить после обновления) со ссылками на русскую документацию, сверено с 2.1.358
 - [Harness (обвязка)](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/README.md#harness-обвязка): концепт «обвязка важнее модели» + автономный pipeline recon → verify → triage → patch на базе anthropics/defending-code-reference-harness
 - [Топ-15 скиллов по install-count (skills.sh)](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/README.md#топ-15-скиллов-skillssh): то, что 100K+ людей реально установили
 - [Топ MCP под Claude Code](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/README.md#mcp-серверы): ежедневный сетап на 5-7 серверов
@@ -29,7 +29,7 @@
 - [Evals](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/README.md#evals): регрессионные тесты для агентных workflow — гайды Anthropic, двухслойный грейдер, promptfoo / inspect_ai / deepeval / phoenix / tau2-bench
 - [Mods](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/README.md#mods): плагины на основе function hooks, работающие внутри процесса Claude Code (2.1.287+) — сравнение с settings hooks / skills / MCP, проверка с помощью claude plugin validate, примеры от Anthropic и каталог модов от сообщества
 - [Шаблоны CLAUDE.md](https://github.com/sfrangulov/claude-code-handbook-ru/tree/main/examples): production-конфиги под Next.js, Python/FastAPI, Terraform
-- [Полный каталог: 1412 записей](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/catalog/README.md): сырая выгрузка по всем типам без курирования
+- [Полный каталог: 1416 записей](https://github.com/sfrangulov/claude-code-handbook-ru/blob/main/catalog/README.md): сырая выгрузка по всем типам без курирования
 
 ## Безопасность и enterprise
 

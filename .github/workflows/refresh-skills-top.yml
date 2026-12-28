@@ -34,6 +34,8 @@ jobs:
           node-version: '24'
 
       - name: Pull fresh install counts from skills.sh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}  # возраст и существование репозиториев
         run: node scripts/refresh-top-skills.mjs --write
 
       - name: Regenerate README.md

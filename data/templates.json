@@ -8,6 +8,7 @@
     { "name": "multica-ai/andrej-karpathy-skills", "url": "https://github.com/multica-ai/andrej-karpathy-skills", "desc": "`CLAUDE.md`, составленный на основе практик Andrej Karpathy. 223k⭐, но не обновляется с апреля 2026 года." },
     { "name": "garrytan/gstack", "url": "https://github.com/garrytan/gstack", "desc": "Настройка среды от Garry Tan: 23 инструмента с заданными подходами к работе. 132k⭐." },
     { "name": "affaan-m/ECC", "url": "https://github.com/affaan-m/ECC", "desc": "Полная оптимизация обвязки: скиллы, инстинкты, память, разработка с предварительным исследованием. 255k⭐." },
+    { "name": "VoltAgent/awesome-design-md", "url": "https://github.com/VoltAgent/awesome-design-md", "desc": "Больше 130 файлов `DESIGN.md`, составленных по сайтам Claude, Vercel, Linear, Stripe и других известных продуктов. В каждом описаны цвета, шрифты, отступы и правила оформления. Кладёшь файл в корень проекта, и агент верстает в этом стиле. Файлы составлены по итогам разбора готовых сайтов, к официальным дизайн-системам компаний они не относятся. Бери их за отправную точку, не копируй чужой бренд. 147k⭐." },
     { "name": "davila7/claude-code-templates", "url": "https://github.com/davila7/claude-code-templates", "desc": "CLI для настройки и мониторинга Claude Code с готовыми наборами настроек под стек. 31k⭐." }
   ],
   "stacks": [
