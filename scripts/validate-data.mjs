@@ -109,6 +109,16 @@ function checkCompactEntry(entry, path, errs) {
   }
 }
 
+function checkRecentEntry(entry, path, errs) {
+  // data/recent.json: written by scripts/refresh-recent.mjs.
+  if (!isUrlLike(entry.url)) errs.push(`${path}: bad "url" (${JSON.stringify(entry.url)})`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(entry.added ?? '')) errs.push(`${path}: "added" must be YYYY-MM-DD`);
+  const allowed = new Set(['url', 'added']);
+  for (const k of Object.keys(entry)) {
+    if (!allowed.has(k)) errs.push(`${path}: unexpected key "${k}"`);
+  }
+}
+
 // ----- per-ref dispatch -----------------------------------------------------
 
 const PATH_SCHEMAS = {
@@ -143,6 +153,14 @@ const PATH_SCHEMAS = {
   'ru-content.youtube': checkPlainEntry,
   'security.main': checkPlainEntry,
   'security.enterprise': checkPlainEntry,
+  'evals.official': checkPlainEntry,
+  'evals.tools': checkPlainEntry,
+  'misc.harnessReading': checkPlainEntry,
+  'misc.workflowMethodologies': checkPlainEntry,
+  'misc.crossModel': checkPlainEntry,
+  'misc.orchestrationBackground': checkPlainEntry,
+  'misc.orchestrationGui': checkPlainEntry,
+  'misc.orchestrationLoop': checkPlainEntry,
   'misc.prompting': checkPlainEntry,
   'misc.channels': checkPlainEntry,
   'misc.podcasts': checkPlainEntry,
@@ -150,6 +168,7 @@ const PATH_SCHEMAS = {
   'misc.competitors': checkPlainEntry,
   'misc.utilities': checkPlainEntry,
   'skills-top.items': checkSkillsTopEntry,
+  'recent.items': checkRecentEntry,
 
   // Catalog data (data/catalog/*.json) — compact { name, url } only
   'catalog/skills.items': checkCompactEntry,
@@ -171,6 +190,19 @@ function resolveByPath(obj, parts) {
     cur = cur[p];
   }
   return cur;
+}
+
+// Every array in the data must have a schema above: without this a new section
+// would silently skip validation.
+function findUnknownArrays(value, ref, out) {
+  if (Array.isArray(value)) {
+    if (!PATH_SCHEMAS[ref]) out.push(ref);
+  } else if (value && typeof value === 'object') {
+    for (const [k, v] of Object.entries(value)) {
+      if (!k.startsWith('_')) findUnknownArrays(v, `${ref}.${k}`, out);
+    }
+  }
+  return out;
 }
 
 async function loadJsonFiles() {
@@ -204,6 +236,9 @@ async function main() {
   let total = 0;
 
   for (const f of files) {
+    for (const ref of findUnknownArrays(f.data, f.prefix, [])) {
+      errors.push(`${f.rel}: no schema for "${ref}", add it to PATH_SCHEMAS`);
+    }
     for (const ref of Object.keys(PATH_SCHEMAS)) {
       // ref like "catalog/skills.items" or "subagents.productionCollections.items".
       // File prefix is everything up to the first dot AFTER any slash.
