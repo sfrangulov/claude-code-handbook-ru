@@ -83,13 +83,13 @@
       "slug": "microsoft/azure-skills@microsoft-foundry",
       "url": "https://skills.sh/microsoft/azure-skills/microsoft-foundry",
       "desc": "Официальный скилл Microsoft для работы с Microsoft Foundry: создаёт проект и ресурсы, разворачивает модели и агентов, запускает оценки и fine-tuning, разбирается с квотами и правами доступа. Нужен Azure Developer CLI (`azd`), расширение `microsoft.foundry` скилл при первом запуске ставит сам. Бери, только если строишь агентов или разворачиваешь модели в Azure: для обычного деплоя в Azure у Microsoft есть отдельные скиллы.",
-      "count": 955100
+      "count": 956500
     },
     {
       "slug": "microsoft/azure-skills@azure-diagnostics",
       "url": "https://skills.sh/microsoft/azure-skills/azure-diagnostics",
       "desc": "Официальный скилл Microsoft для разбора сбоев в Azure. Поддерживает App Service, Functions, Container Apps, AKS, виртуальные машины, Event Hubs и Service Bus. Сначала проверяет состояние ресурса, затем изучает логи, метрики и последние изменения. Если доступа к облаку нет, разбирает присланные логи. Бери, только если твои сервисы работают в Azure.",
-      "count": 945700
+      "count": 947900
     }
   ]
 }
