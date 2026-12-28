@@ -28,6 +28,7 @@
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, relative } from 'node:path';
+import { dateRu, firstSentence, loadRecent } from './lib/entries.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO = dirname(__dirname);
@@ -191,83 +192,10 @@ function parseFormsArg(value) {
   return { ref, forms };
 }
 
-// Which README section an entry belongs to: the longest matching prefix wins.
-const SECTIONS = {
-  'misc.harnessReading': ['Harness', '#harness-обвязка'],
-  'misc.orchestration': ['Оркестрация', '#оркестрация-и-параллельные-агенты'],
-  'misc.workflowMethodologies': ['Методологии', '#методологии-разработки'],
-  'misc.crossModel': ['Методологии', '#методологии-разработки'],
-  misc: ['Прочее', '#прочие-ресурсы'],
-  evals: ['Evals', '#evals'],
-  hooks: ['Hooks', '#hooks'],
-  mcp: ['MCP', '#mcp-серверы'],
-  mods: ['Mods', '#mods'],
-  plugins: ['Plugins', '#plugins'],
-  'ru-content': ['На русском', '#гайды-и-контент-на-русском'],
-  security: ['Безопасность', '#безопасность-и-корпоративное-использование'],
-  skills: ['Skills', '#skills'],
-  statuslines: ['Строки состояния', '#строки-состояния'],
-  subagents: ['Sub-agents', '#sub-agents'],
-  templates: ['Шаблоны', '#шаблоны-claudemd'],
-  'terminal-agents': ['Терминал', '#терминал-и-сессии-агентов'],
-  'usage-cost': ['Расходы', '#мониторинг-расхода-и-стоимости'],
-};
-
-function sectionOf(ref) {
-  const key = Object.keys(SECTIONS)
-    .filter((k) => ref.startsWith(k))
-    .sort((a, b) => b.length - a.length)[0];
-  if (!key) throw new Error(`no README section for "${ref}", add it to SECTIONS`);
-  return SECTIONS[key];
-}
-
-const MONTHS_RU = [
-  'января', 'февраля', 'марта', 'апреля', 'мая', 'июня',
-  'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря',
-];
-
-function firstSentence(desc) {
-  const m = desc.match(/^.+?[.!?](?=\s+[А-ЯЁA-Z`«\d]|$)/);
-  return m ? m[0] : desc;
-}
-
 async function renderRecent(limit) {
-  const { items } = await loadData('recent.json');
-  const byUrl = new Map();
-  const collect = (value, ref) => {
-    if (Array.isArray(value)) {
-      for (const e of value) {
-        const url = e.url ?? e.link?.url;
-        if (url && e.desc && !byUrl.has(url)) byUrl.set(url, { ...e, url, section: sectionOf(ref) });
-      }
-    } else if (value && typeof value === 'object') {
-      for (const [k, v] of Object.entries(value)) collect(v, `${ref}.${k}`);
-    }
-  };
-  for (const f of (await readdir(DATA_DIR)).filter((x) => x.endsWith('.json')).sort()) {
-    if (f !== 'recent.json' && f !== 'skills-top.json') collect(await loadData(f), f.replace(/\.json$/, ''));
-  }
-
-  // An entry removed or renamed after the last refresh is skipped, not an error.
-  const known = items.filter((i) => byUrl.has(i.url)).map((i) => ({ ...byUrl.get(i.url), added: i.added }));
-
-  // Within a day take one entry per section in turn, so that six new articles
-  // do not push out everything else.
-  const seen = new Map();
-  const ranked = known.map((e) => {
-    const key = `${e.added} ${e.section[0]}`;
-    seen.set(key, (seen.get(key) ?? 0) + 1);
-    return { ...e, turn: seen.get(key) };
-  });
-  ranked.sort((a, b) => b.added.localeCompare(a.added) || a.turn - b.turn);
-
-  return ranked
+  return (await loadRecent())
     .slice(0, limit)
-    .map((e) => {
-      const [, month, day] = e.added.split('-').map(Number);
-      const [label, anchor] = e.section;
-      return `- [${e.name}](${e.url}) — ${firstSentence(e.desc)} [${label}](${anchor}), ${day} ${MONTHS_RU[month - 1]}.`;
-    })
+    .map((e) => `- [${e.name}](${e.url}) — ${firstSentence(e.desc)} [${e.section[0]}](${e.section[1]}), ${dateRu(e.added)}.`)
     .join('\n');
 }
 

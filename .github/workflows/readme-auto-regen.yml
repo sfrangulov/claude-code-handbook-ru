@@ -21,6 +21,7 @@ on:
       - 'catalog/**.template.md'
       - 'llms.template.txt'
       - 'scripts/build-readme.mjs'
+      - 'scripts/lib/**'
       - '.github/workflows/readme-auto-regen.yml'
   workflow_dispatch:
 
