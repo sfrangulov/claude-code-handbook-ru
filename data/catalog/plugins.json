@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "name": "AgentsChat",
+      "url": "https://github.com/swswordholy-tech/AgentsChat"
+    },
+    {
       "name": "ashlr-plugin",
       "url": "https://github.com/ashlrai/ashlr-plugin"
     },
