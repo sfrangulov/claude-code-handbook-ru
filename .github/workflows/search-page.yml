@@ -1,0 +1,44 @@
+name: Search page is up to date
+
+# https://handbook.frangulov.dev/ takes the data from main by itself, usually
+# within 10 minutes. If it stops, nobody would notice: the page keeps working
+# with old entries. This check turns red instead. It has no access to the page's
+# server and only reads what every visitor can.
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PAGE: https://handbook.frangulov.dev
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # the commit on the page is looked up in the history
+
+      - name: The page has everything that was in main an hour ago
+        run: |
+          curl -fsS --retry 3 --retry-all-errors "$PAGE/data/current.json" -o current.json
+          commit=$(jq -r .commit current.json)
+          [[ "$commit" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::No commit in current.json"; exit 1; }
+          due=$(git rev-list -1 --first-parent --before='1 hour ago' HEAD)
+          echo "On the page: $commit, expected at least: $due"
+          git merge-base --is-ancestor "$due" "$commit" || { echo "::error::The search page is behind main: it shows $commit, main had $due an hour ago"; exit 1; }
+
+      - name: Every list has its section
+        run: |
+          unsorted=$(jq -r '.unsorted | join(", ")' current.json)
+          [ -z "$unsorted" ] || { echo "::error::No section on the search page for: $unsorted"; exit 1; }
+
+      - name: Search by meaning answers
+        run: |
+          curl -fsS --retry 3 --retry-all-errors -H 'content-type: application/json' \
+            -d '{"inputs":"следить за расходами","truncate":true}' "$PAGE/embed" | jq -e '.[0] | length == 1024'
