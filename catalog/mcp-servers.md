@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 811.
+**Записей:** 813.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -502,6 +502,8 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything)
 - [MoltyCel/moltrust-mcp-server](https://github.com/MoltyCel/moltrust-mcp-server)
 - [montumodi/mongodb-atlas-mcp-server](https://github.com/montumodi/mongodb-atlas-mcp-server)
+- [mpdata-dev/ozon-prices-mcp](https://github.com/mpdata-dev/ozon-prices-mcp)
+- [mpdata-dev/wildberries-competitors-mcp](https://github.com/mpdata-dev/wildberries-competitors-mcp)
 - [mpeirone/zabbix-mcp-server](https://github.com/mpeirone/zabbix-mcp-server)
 - [mrostamii/rancher-mcp-server](https://github.com/mrostamii/rancher-mcp-server)
 - [muhannad-hash/mcp-shield](https://github.com/muhannad-hash/mcp-shield)

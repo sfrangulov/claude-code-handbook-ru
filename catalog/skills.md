@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Скилл подгружается автоматически, когда задача попадает под его описание — поэтому имеет смысл накопить несколько узкоспециализированных, а не один универсальный.
 
-**Записей:** 170.
+**Записей:** 171.
 
 📌 Курируемая подборка — в [главном README](../README.md#skills). Здесь — широкая выборка для поиска и SEO.
 
@@ -114,6 +114,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [md2wechat](https://github.com/geekjourneyx/md2wechat-skill)
 - [MengTo/Skills](https://github.com/MengTo/Skills)
 - [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills)
+- [mpdata-dev/ozon-wildberries-skills](https://github.com/mpdata-dev/ozon-wildberries-skills)
 - [n8n-skills](https://github.com/czlonkowski/n8n-skills)
 - [nano-banana-pro-prompts-recommend-skill](https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill)
 - [nano-image-generator-skill](https://github.com/lxfater/nano-image-generator-skill)

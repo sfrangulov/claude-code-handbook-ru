@@ -22,7 +22,7 @@ CI gate: node scripts/build-readme.mjs --check
 
 Ежедневные разборы и обзоры релизов — в Telegram [@cc_consultant](https://t.me/cc_consultant). Связь и консультации: [@sfrangulov](https://t.me/sfrangulov).
 
-**Полный каталог без отбора (1417 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
+**Полный каталог без отбора (1422 записи по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
 
 > 🔎 **[Поиск по справочнику](https://handbook.frangulov.dev/)**: опиши задачу своими словами, например «следить за расходами», и поиск подберёт подходящие инструменты и статьи.
 >
@@ -231,7 +231,7 @@ Anthropic свёл опыт команд к циклу **модель угроз
 
 Скиллы — это наборы инструкций для повторяющихся задач. Claude подгружает нужный скилл, когда задача подходит под его описание. Например, для разработки через тесты (TDD), проверки кода или поиска проблем с производительностью. См. [официальное руководство](https://code.claude.com/docs/en/skills).
 
-> 📂 Полный каталог: **[170 записей →](./catalog/skills.md)**
+> 📂 Полный каталог: **[171 запись →](./catalog/skills.md)**
 
 ### Топ-15 скиллов (skills.sh)
 
@@ -589,7 +589,7 @@ Evals помогают проверить, стал ли агент работа
 
 Плагин объединяет скиллы, субагентов, хуки, MCP-серверы и [моды](#mods) в один артефакт. Один плагин устанавливается одной командой `/plugin install <name>`. См. [официальное руководство](https://code.claude.com/docs/en/plugins).
 
-> 📂 Полный каталог: **[18 записей →](./catalog/plugins.md)**
+> 📂 Полный каталог: **[20 записей →](./catalog/plugins.md)**
 
 ### Главные маркетплейсы
 
@@ -778,7 +778,7 @@ claude plugin validate claude-code-playground/claude-code/mods/blast-radius
 
 [Model Context Protocol](https://modelcontextprotocol.io/) — стандарт для подключения внешних инструментов к LLM. Все MCP-серверы работают в Claude Code, Claude Desktop и Cursor.
 
-> 📂 Полный каталог: **[811 записей →](./catalog/mcp-servers.md)** — собран из [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) и официального реестра.
+> 📂 Полный каталог: **[813 записей →](./catalog/mcp-servers.md)** — собран из [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) и официального реестра.
 
 > **Правило из практики:** пять хорошо подобранных MCP-серверов лучше двадцати, но причина не та, которую обычно называют.
 >
@@ -1143,16 +1143,16 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Здесь собраны ссылки из нескольких публичных подборок. Если ищешь инструмент для редкой задачи, загляни в каталог. Качество проектов разное; мои рекомендации собраны в [главном README](../README.md).
 
-**Всего записей: 1417.**
+**Всего записей: 1422.**
 
 ## Разделы
 
 | Раздел | Описание | Записей |
 |---|---|---:|
-| [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 811 |
-| [Скиллы](./skills.md) | скиллы под конкретные задачи | 170 |
+| [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 813 |
+| [Скиллы](./skills.md) | скиллы под конкретные задачи | 171 |
 | [Sub-agents](./subagents.md) | специализированные субагенты | 147 |
-| [Плагины](./plugins.md) | упаковка скиллов, субагентов и MCP в один артефакт | 18 |
+| [Плагины](./plugins.md) | упаковка скиллов, субагентов и MCP в один артефакт | 20 |
 | [Hooks](./hooks.md) | связанные проекты и идеи | 8 |
 | [CLAUDE.md шаблоны и opinionated-сетапы](./templates.md) | авторские конфиги | 10 |
 | [Экосистема](./ecosystem.md) | утилиты, фреймворки, CLI-обёртки, статус-лайны | 240 |
@@ -1499,7 +1499,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 811.
+**Записей:** 813.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -1992,6 +1992,8 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything)
 - [MoltyCel/moltrust-mcp-server](https://github.com/MoltyCel/moltrust-mcp-server)
 - [montumodi/mongodb-atlas-mcp-server](https://github.com/montumodi/mongodb-atlas-mcp-server)
+- [mpdata-dev/ozon-prices-mcp](https://github.com/mpdata-dev/ozon-prices-mcp)
+- [mpdata-dev/wildberries-competitors-mcp](https://github.com/mpdata-dev/wildberries-competitors-mcp)
 - [mpeirone/zabbix-mcp-server](https://github.com/mpeirone/zabbix-mcp-server)
 - [mrostamii/rancher-mcp-server](https://github.com/mrostamii/rancher-mcp-server)
 - [muhannad-hash/mcp-shield](https://github.com/muhannad-hash/mcp-shield)
@@ -2335,7 +2337,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Плагин — упаковка скиллов, субагентов, hooks и MCP-серверов в один артефакт. Ставится через `/plugin marketplace add <repo>`.
 
-**Записей:** 18.
+**Записей:** 20.
 
 📌 Курируемая подборка — в [главном README](../README.md#plugins). Здесь — широкая выборка для поиска и SEO.
 
@@ -2353,6 +2355,8 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [claude-plugins.riasistemas.com.br/instagram](https://claude-plugins.riasistemas.com.br/instagram)
 - [claude-plugins.riasistemas.com.br/whatsapp](https://claude-plugins.riasistemas.com.br/whatsapp)
 - [design-plugin](https://github.com/0xdesign/design-plugin)
+- [mpdata-dev/ozon-or-wildberries](https://github.com/mpdata-dev/ozon-or-wildberries)
+- [mpdata-dev/wb-ozon-seller-analyst](https://github.com/mpdata-dev/wb-ozon-seller-analyst)
 - [notify](https://github.com/ApurvBazari/claude-plugins)
 - [plugins-for-claude-natives](https://github.com/team-attention/plugins-for-claude-natives)
 - [production-grade](https://github.com/nagisanzenin/production-grade)
@@ -2422,7 +2426,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Скилл подгружается автоматически, когда задача попадает под его описание — поэтому имеет смысл накопить несколько узкоспециализированных, а не один универсальный.
 
-**Записей:** 170.
+**Записей:** 171.
 
 📌 Курируемая подборка — в [главном README](../README.md#skills). Здесь — широкая выборка для поиска и SEO.
 
@@ -2527,6 +2531,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [md2wechat](https://github.com/geekjourneyx/md2wechat-skill)
 - [MengTo/Skills](https://github.com/MengTo/Skills)
 - [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills)
+- [mpdata-dev/ozon-wildberries-skills](https://github.com/mpdata-dev/ozon-wildberries-skills)
 - [n8n-skills](https://github.com/czlonkowski/n8n-skills)
 - [nano-banana-pro-prompts-recommend-skill](https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill)
 - [nano-image-generator-skill](https://github.com/lxfater/nano-image-generator-skill)
