@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 811.
+**Записей:** 812.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -685,6 +685,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [shuji-bonji/xcomet-mcp-server](https://github.com/shuji-bonji/xcomet-mcp-server)
 - [silenceper/mcp-k8s](https://github.com/silenceper/mcp-k8s)
 - [sirmews/mcp-pinecone](https://github.com/sirmews/mcp-pinecone)
+- [skarndb/vibesmena-mcp](https://github.com/skarndb/vibesmena-mcp)
 - [skedgo/tripgo-mcp-server](https://github.com/skedgo/tripgo-mcp-server)
 - [slouchd/cyberchef-api-mcp-server](https://github.com/slouchd/cyberchef-api-mcp-server)
 - [smith-and-web/obsidian-mcp-server](https://github.com/smith-and-web/obsidian-mcp-server)
