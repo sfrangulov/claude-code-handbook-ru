@@ -22,7 +22,7 @@ CI gate: node scripts/build-readme.mjs --check
 
 Ежедневные разборы и обзоры релизов — в Telegram [@cc_consultant](https://t.me/cc_consultant). Связь и консультации: [@sfrangulov](https://t.me/sfrangulov).
 
-**Полный каталог без отбора (1417 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
+**Полный каталог без отбора (1418 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
 
 > 🔎 **[Поиск по справочнику](https://handbook.frangulov.dev/)**: опиши задачу своими словами, например «следить за расходами», и поиск подберёт подходящие инструменты и статьи.
 >
@@ -778,7 +778,7 @@ claude plugin validate claude-code-playground/claude-code/mods/blast-radius
 
 [Model Context Protocol](https://modelcontextprotocol.io/) — стандарт для подключения внешних инструментов к LLM. Все MCP-серверы работают в Claude Code, Claude Desktop и Cursor.
 
-> 📂 Полный каталог: **[811 записей →](./catalog/mcp-servers.md)** — собран из [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) и официального реестра.
+> 📂 Полный каталог: **[812 записей →](./catalog/mcp-servers.md)** — собран из [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) и официального реестра.
 
 > **Правило из практики:** пять хорошо подобранных MCP-серверов лучше двадцати, но причина не та, которую обычно называют.
 >
@@ -1143,13 +1143,13 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Здесь собраны ссылки из нескольких публичных подборок. Если ищешь инструмент для редкой задачи, загляни в каталог. Качество проектов разное; мои рекомендации собраны в [главном README](../README.md).
 
-**Всего записей: 1417.**
+**Всего записей: 1418.**
 
 ## Разделы
 
 | Раздел | Описание | Записей |
 |---|---|---:|
-| [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 811 |
+| [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 812 |
 | [Скиллы](./skills.md) | скиллы под конкретные задачи | 170 |
 | [Sub-agents](./subagents.md) | специализированные субагенты | 147 |
 | [Плагины](./plugins.md) | упаковка скиллов, субагентов и MCP в один артефакт | 18 |
@@ -1499,7 +1499,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 811.
+**Записей:** 812.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -2303,6 +2303,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [yincongcyincong/VictoriaMetrics-mcp-server](https://github.com/yincongcyincong/VictoriaMetrics-mcp-server)
 - [yoryocoruxo-ai/rendoc-mcp-server](https://github.com/yoryocoruxo-ai/rendoc-mcp-server)
 - [youichi-uda/godot-mcp-pro](https://github.com/youichi-uda/godot-mcp-pro)
+- [YouTube Transcript Scraper (Apify)](https://apify.com/johnvc/youtubetranscripts)
 - [YuChenSSR/mindmap-mcp-server](https://github.com/YuChenSSR/mindmap-mcp-server)
 - [yWorks/mcp-typescribe](https://github.com/yWorks/mcp-typescribe)
 - [Zacccck/Claude-MCP-Read-Email-Attachments](https://github.com/Zacccck/Claude-MCP-Read-Email-Attachments)
