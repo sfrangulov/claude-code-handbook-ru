@@ -22,7 +22,7 @@ CI gate: node scripts/build-readme.mjs --check
 
 Ежедневные разборы и обзоры релизов — в Telegram [@cc_consultant](https://t.me/cc_consultant). Связь и консультации: [@sfrangulov](https://t.me/sfrangulov).
 
-**Полный каталог без отбора (1417 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
+**Полный каталог без отбора (1419 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
 
 > 🔎 **[Поиск по справочнику](https://handbook.frangulov.dev/)**: опиши задачу своими словами, например «следить за расходами», и поиск подберёт подходящие инструменты и статьи.
 >
@@ -231,7 +231,7 @@ Anthropic свёл опыт команд к циклу **модель угроз
 
 Скиллы — это наборы инструкций для повторяющихся задач. Claude подгружает нужный скилл, когда задача подходит под его описание. Например, для разработки через тесты (TDD), проверки кода или поиска проблем с производительностью. См. [официальное руководство](https://code.claude.com/docs/en/skills).
 
-> 📂 Полный каталог: **[170 записей →](./catalog/skills.md)**
+> 📂 Полный каталог: **[171 запись →](./catalog/skills.md)**
 
 ### Топ-15 скиллов (skills.sh)
 
@@ -778,7 +778,7 @@ claude plugin validate claude-code-playground/claude-code/mods/blast-radius
 
 [Model Context Protocol](https://modelcontextprotocol.io/) — стандарт для подключения внешних инструментов к LLM. Все MCP-серверы работают в Claude Code, Claude Desktop и Cursor.
 
-> 📂 Полный каталог: **[811 записей →](./catalog/mcp-servers.md)** — собран из [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) и официального реестра.
+> 📂 Полный каталог: **[812 записей →](./catalog/mcp-servers.md)** — собран из [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) и официального реестра.
 
 > **Правило из практики:** пять хорошо подобранных MCP-серверов лучше двадцати, но причина не та, которую обычно называют.
 >
@@ -1143,14 +1143,14 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Здесь собраны ссылки из нескольких публичных подборок. Если ищешь инструмент для редкой задачи, загляни в каталог. Качество проектов разное; мои рекомендации собраны в [главном README](../README.md).
 
-**Всего записей: 1417.**
+**Всего записей: 1419.**
 
 ## Разделы
 
 | Раздел | Описание | Записей |
 |---|---|---:|
-| [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 811 |
-| [Скиллы](./skills.md) | скиллы под конкретные задачи | 170 |
+| [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 812 |
+| [Скиллы](./skills.md) | скиллы под конкретные задачи | 171 |
 | [Sub-agents](./subagents.md) | специализированные субагенты | 147 |
 | [Плагины](./plugins.md) | упаковка скиллов, субагентов и MCP в один артефакт | 18 |
 | [Hooks](./hooks.md) | связанные проекты и идеи | 8 |
@@ -1499,7 +1499,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 811.
+**Записей:** 812.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -2175,6 +2175,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [shuji-bonji/xcomet-mcp-server](https://github.com/shuji-bonji/xcomet-mcp-server)
 - [silenceper/mcp-k8s](https://github.com/silenceper/mcp-k8s)
 - [sirmews/mcp-pinecone](https://github.com/sirmews/mcp-pinecone)
+- [skarndb/vibesmena-mcp](https://github.com/skarndb/vibesmena-mcp)
 - [skedgo/tripgo-mcp-server](https://github.com/skedgo/tripgo-mcp-server)
 - [slouchd/cyberchef-api-mcp-server](https://github.com/slouchd/cyberchef-api-mcp-server)
 - [smith-and-web/obsidian-mcp-server](https://github.com/smith-and-web/obsidian-mcp-server)
@@ -2422,7 +2423,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Скилл подгружается автоматически, когда задача попадает под его описание — поэтому имеет смысл накопить несколько узкоспециализированных, а не один универсальный.
 
-**Записей:** 170.
+**Записей:** 171.
 
 📌 Курируемая подборка — в [главном README](../README.md#skills). Здесь — широкая выборка для поиска и SEO.
 
@@ -2561,6 +2562,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [shadcn/ui](https://ui.shadcn.com/docs/skills)
 - [sim-xia/skill-cortex-server](https://github.com/Sim-xia/skill-cortex-server)
 - [Simon Willison: Claude Skills are awesome, maybe a bigger deal than MCP](https://simonwillison.net/2025/Oct/16/claude-skills)
+- [skarndb/vibesmena-skills](https://github.com/skarndb/vibesmena-skills)
 - [skill-builder](https://github.com/Scottpedia0/skill-builder)
 - [skill-codex](https://github.com/skills-directory/skill-codex)
 - [skill-threat-modeling](https://github.com/fr33d3m0n/threat-modeling)

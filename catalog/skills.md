@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Скилл подгружается автоматически, когда задача попадает под его описание — поэтому имеет смысл накопить несколько узкоспециализированных, а не один универсальный.
 
-**Записей:** 170.
+**Записей:** 171.
 
 📌 Курируемая подборка — в [главном README](../README.md#skills). Здесь — широкая выборка для поиска и SEO.
 
@@ -148,6 +148,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [shadcn/ui](https://ui.shadcn.com/docs/skills)
 - [sim-xia/skill-cortex-server](https://github.com/Sim-xia/skill-cortex-server)
 - [Simon Willison: Claude Skills are awesome, maybe a bigger deal than MCP](https://simonwillison.net/2025/Oct/16/claude-skills)
+- [skarndb/vibesmena-skills](https://github.com/skarndb/vibesmena-skills)
 - [skill-builder](https://github.com/Scottpedia0/skill-builder)
 - [skill-codex](https://github.com/skills-directory/skill-codex)
 - [skill-threat-modeling](https://github.com/fr33d3m0n/threat-modeling)
