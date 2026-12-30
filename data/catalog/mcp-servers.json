@@ -2457,6 +2457,10 @@
       "url": "https://github.com/redis/mcp-redis-cloud"
     },
     {
+      "name": "Revenue Scout",
+      "url": "https://github.com/akii-technologies/revenue-scout-plugins"
+    },
+    {
       "name": "reza-gholizade/k8s-mcp-server",
       "url": "https://github.com/reza-gholizade/k8s-mcp-server"
     },
