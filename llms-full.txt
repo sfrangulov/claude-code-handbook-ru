@@ -22,7 +22,7 @@ CI gate: node scripts/build-readme.mjs --check
 
 Ежедневные разборы и обзоры релизов — в Telegram [@cc_consultant](https://t.me/cc_consultant). Связь и консультации: [@sfrangulov](https://t.me/sfrangulov).
 
-**Полный каталог без отбора (1417 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
+**Полный каталог без отбора (1418 записей по типам)** — в [catalog/](./catalog/README.md). В эту подборку вошли инструменты, которыми я пользуюсь в клиентских проектах, и популярные инструменты с большим числом установок.
 
 > 🔎 **[Поиск по справочнику](https://handbook.frangulov.dev/)**: опиши задачу своими словами, например «следить за расходами», и поиск подберёт подходящие инструменты и статьи.
 >
@@ -589,7 +589,7 @@ Evals помогают проверить, стал ли агент работа
 
 Плагин объединяет скиллы, субагентов, хуки, MCP-серверы и [моды](#mods) в один артефакт. Один плагин устанавливается одной командой `/plugin install <name>`. См. [официальное руководство](https://code.claude.com/docs/en/plugins).
 
-> 📂 Полный каталог: **[18 записей →](./catalog/plugins.md)**
+> 📂 Полный каталог: **[19 записей →](./catalog/plugins.md)**
 
 ### Главные маркетплейсы
 
@@ -1143,7 +1143,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Здесь собраны ссылки из нескольких публичных подборок. Если ищешь инструмент для редкой задачи, загляни в каталог. Качество проектов разное; мои рекомендации собраны в [главном README](../README.md).
 
-**Всего записей: 1417.**
+**Всего записей: 1418.**
 
 ## Разделы
 
@@ -1152,7 +1152,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 | [MCP-серверы](./mcp-servers.md) | все известные серверы из публичных awesome-lists | 811 |
 | [Скиллы](./skills.md) | скиллы под конкретные задачи | 170 |
 | [Sub-agents](./subagents.md) | специализированные субагенты | 147 |
-| [Плагины](./plugins.md) | упаковка скиллов, субагентов и MCP в один артефакт | 18 |
+| [Плагины](./plugins.md) | упаковка скиллов, субагентов и MCP в один артефакт | 19 |
 | [Hooks](./hooks.md) | связанные проекты и идеи | 8 |
 | [CLAUDE.md шаблоны и opinionated-сетапы](./templates.md) | авторские конфиги | 10 |
 | [Экосистема](./ecosystem.md) | утилиты, фреймворки, CLI-обёртки, статус-лайны | 240 |
@@ -2335,7 +2335,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Плагин — упаковка скиллов, субагентов, hooks и MCP-серверов в один артефакт. Ставится через `/plugin marketplace add <repo>`.
 
-**Записей:** 18.
+**Записей:** 19.
 
 📌 Курируемая подборка — в [главном README](../README.md#plugins). Здесь — широкая выборка для поиска и SEO.
 
@@ -2346,6 +2346,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat)
 - [ashlr-plugin](https://github.com/ashlrai/ashlr-plugin)
 - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins)
+- [carbium-sh/skills](https://github.com/carbium-sh/skills)
 - [CCPlugins](https://github.com/brennercruvinel/CCPlugins)
 - [claude-code-plugin](https://github.com/browserbase/claude-code-plugin)
 - [claude-code-plugins-plus-skills](https://github.com/jeremylongshore/tons-of-skills-marketplace)
