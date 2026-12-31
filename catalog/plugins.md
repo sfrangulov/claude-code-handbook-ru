@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 Плагин — упаковка скиллов, субагентов, hooks и MCP-серверов в один артефакт. Ставится через `/plugin marketplace add <repo>`.
 
-**Записей:** 19.
+**Записей:** 21.
 
 📌 Курируемая подборка — в [главном README](../README.md#plugins). Здесь — широкая выборка для поиска и SEO.
 
@@ -28,6 +28,8 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [claude-plugins.riasistemas.com.br/instagram](https://claude-plugins.riasistemas.com.br/instagram)
 - [claude-plugins.riasistemas.com.br/whatsapp](https://claude-plugins.riasistemas.com.br/whatsapp)
 - [design-plugin](https://github.com/0xdesign/design-plugin)
+- [mpdata-dev/ozon-or-wildberries](https://github.com/mpdata-dev/ozon-or-wildberries)
+- [mpdata-dev/wb-ozon-seller-analyst](https://github.com/mpdata-dev/wb-ozon-seller-analyst)
 - [notify](https://github.com/ApurvBazari/claude-plugins)
 - [plugins-for-claude-natives](https://github.com/team-attention/plugins-for-claude-natives)
 - [production-grade](https://github.com/nagisanzenin/production-grade)

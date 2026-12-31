@@ -1941,6 +1941,10 @@
       "url": "https://github.com/montumodi/mongodb-atlas-mcp-server"
     },
     {
+      "name": "mpdata-dev/ozon-prices-mcp",
+      "url": "https://github.com/mpdata-dev/ozon-prices-mcp"
+    },
+    {
       "name": "mpeirone/zabbix-mcp-server",
       "url": "https://github.com/mpeirone/zabbix-mcp-server"
     },

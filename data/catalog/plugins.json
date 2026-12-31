@@ -45,6 +45,14 @@
       "url": "https://github.com/0xdesign/design-plugin"
     },
     {
+      "name": "mpdata-dev/ozon-or-wildberries",
+      "url": "https://github.com/mpdata-dev/ozon-or-wildberries"
+    },
+    {
+      "name": "mpdata-dev/wb-ozon-seller-analyst",
+      "url": "https://github.com/mpdata-dev/wb-ozon-seller-analyst"
+    },
+    {
       "name": "notify",
       "url": "https://github.com/ApurvBazari/claude-plugins"
     },
