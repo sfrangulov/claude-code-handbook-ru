@@ -9,7 +9,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 
 **Совет практика:** не подключай больше 5–7 серверов одновременно — каждый расходует контекст на discovery. Сначала смотри курируемую выборку в [главном README](../README.md#mcp-серверы), потом сюда — за специализированными.
 
-**Записей:** 814.
+**Записей:** 815.
 
 📌 Курируемая подборка — в [главном README](../README.md#mcp-серверы). Здесь — широкая выборка для поиска и SEO.
 
@@ -820,6 +820,7 @@ Edit the template or the JSON data, then run: node scripts/build-readme.mjs
 - [yWorks/mcp-typescribe](https://github.com/yWorks/mcp-typescribe)
 - [Zacccck/Claude-MCP-Read-Email-Attachments](https://github.com/Zacccck/Claude-MCP-Read-Email-Attachments)
 - [zaizaizhao/mcp-swagger-server](https://github.com/zaizaizhao/mcp-swagger-server)
+- [zamb124/linnex-plugins](https://github.com/zamb124/linnex-plugins)
 - [zen-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server)
 - [Zencoder](https://github.com/zencoderai/slack-mcp-server)
 - [zenml-io/mcp-zenml](https://github.com/zenml-io/mcp-zenml)
